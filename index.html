@@ -1,642 +1,425 @@
-<!DOCTYPE html>
-<html>
-<head>
+<!doctype html>
+<html lang="en"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ChainPass | Verified Identity Without Platform-Held Identity Data</title>
-<meta name="description" content="ChainPass gives platforms verified access, authenticated agreements, and private identity infrastructure without transferring identity files to the platform.">
-<meta property="og:title" content="ChainPass | Verified Identity Without Platform-Held Identity Data">
-<meta property="og:description" content="ChainPass gives platforms verified access, authenticated agreements, and private identity infrastructure without transferring identity files to the platform.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://chainpass.io/">
-<meta name="twitter:card" content="summary">
-<script src="./support.js"></script>
-<template id="__bundler_thumbnail" data-bg-color="#f2f2f3">
-<svg viewBox="0 0 120 56" xmlns="http://www.w3.org/2000/svg">
-<rect width="120" height="56" fill="#f2f2f3"/>
-<rect x="30" y="14" width="60" height="28" rx="2" fill="none" stroke="#3e6bf5" stroke-width="1.5"/>
-<text x="60" y="32" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#3e6bf5">CP</text>
-</svg>
-</template>
-</head>
+<title>ChainPass | Verified users. More control. Less liability.</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Enterprise verification. Zero integration fees. ChainPass administers your platform requirements with verified anonymous identity.">
+<script src="https://chainpass.io/vendor/react.js"></script>
+<script src="https://chainpass.io/vendor/react-dom.js"></script>
+<script src="https://chainpass.io/redesign-support.js"></script>
+<style>*{box-sizing:border-box} html{scroll-behavior:smooth} img{max-width:100%}input,textarea{min-width:0;width:100%}a:focus-visible,button:focus-visible{outline:3px solid #8EA4FF;outline-offset:4px}
+#dc-root>.sc-host>div{width:100%!important;height:auto!important;overflow:visible!important}header{height:auto!important;min-height:76px;gap:20px;flex-wrap:wrap;padding-top:16px!important;padding-bottom:16px!important}header nav{gap:22px!important;flex-wrap:wrap}section{scroll-margin-top:20px}pre{overflow:auto}footer a{color:#e4e9f7}
+@media(max-width:1100px){header,section,footer{padding-left:32px!important;padding-right:32px!important}header nav{gap:16px!important}#signup{margin-left:32px!important;margin-right:32px!important}h1{font-size:72px!important}section{gap:36px!important}}
+@media(max-width:760px){header,section,footer{padding-left:20px!important;padding-right:20px!important}header nav{width:100%;gap:16px!important}header>div:last-child{flex-wrap:wrap}section{padding-top:56px!important;padding-bottom:56px!important;gap:32px!important}section[style*="display: grid"],section div[style*="display: grid"]{grid-template-columns:minmax(0,1fr)!important}h1{font-size:58px!important}h2{font-size:44px!important}h3{font-size:23px!important}section div[style*="margin-left: 330px"]{margin-left:0!important}section a[style*="margin-left: 330px"]{margin-left:0!important}section>div{min-width:0}section div[style*="width: 560px"]{width:100%!important}section div[style*="width: 520px"]{width:100%!important}#signup{margin:0 20px 56px!important;padding:24px!important}section div[style*="display: flex; gap: 14px"]{flex-wrap:wrap}section div[style*="display: flex; gap: 12px"]{flex-wrap:wrap}footer>div,footer>div>div[style*="display: flex; gap: 88px"]{flex-wrap:wrap;gap:28px!important}section div[style*="padding: 40px"],section div[style*="padding: 32px 36px"]{padding:24px!important}#videos>div:nth-child(2){height:280px!important}#videos>#how{height:auto!important}section a[style*="white-space: nowrap"]{white-space:normal!important}section div[style*="justify-content: space-between"]{gap:14px!important;flex-wrap:wrap}}
+</style><style>div[style*="gap: 56px"][style*="align-items: center"]{flex-wrap:wrap}@media(max-width:1100px){section[style*="display: grid"]{grid-template-columns:minmax(0,1fr)!important}div[style*="padding: 32px 80px"],div[style*="padding: 28px 80px"]{padding-left:20px!important;padding-right:20px!important;flex-wrap:wrap}div[style*="gap: 48px"][style*="align-items: center"]{flex-wrap:wrap}}</style><style>@media(max-width:760px){section[style*="margin: 0"]{margin-left:20px!important;margin-right:20px!important}span[style*="104px"]{font-size:72px!important}div[style*="white-space: pre"]{white-space:pre-wrap!important;overflow-wrap:anywhere}div[style*="position: relative; height: 560px"]{height:400px!important}div[style*="position: absolute"][style*="padding: 32px"]{left:0!important;right:0!important;width:auto!important;padding:20px!important}} </style><style id="hero-mobile-plate">@media(max-width:760px){#hero-identity-image{height:560px!important}#hero-verification-plate{left:0!important;bottom:-24px!important;width:330px!important;max-width:100%!important}}</style><link rel="icon" type="image/png" href="https://chainpass.io/assets/chainpass-favicon-20261015.png"><link rel="apple-touch-icon" href="https://chainpass.io/assets/chainpass-favicon-20261015.png"><link rel="stylesheet" href="./redesign.css?v=20261016-bottom-left-1"></head>
 <body>
 <x-dc>
 <helmet>
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="_ds/industry-3c9c6f8e-5061-45eb-82b8-3274dfd0173c/styles.css">
-<script src="_ds/industry-3c9c6f8e-5061-45eb-82b8-3274dfd0173c/_ds_bundle.js"></script>
-<script src="./image-slot.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
-:root{--color-accent:#3e6bf5;--color-accent-100:#eaeefe;--color-accent-200:#ccd8fd;--color-accent-300:#a4b7fa;--color-accent-400:#7b95f8;--color-accent-500:#3e6bf5;--color-accent-600:#2f57d6;--color-accent-700:#2646ae;--color-accent-800:#1d3789;--color-accent-900:#16295f;--color-accent-2:#3e6bf5;--color-accent-2-100:#eaeefe;--color-accent-2-200:#ccd8fd;--color-accent-2-300:#a4b7fa;--color-accent-2-400:#7b95f8;--color-accent-2-500:#3e6bf5;--color-accent-2-600:#2f57d6;--color-accent-2-700:#2646ae;--color-accent-2-800:#1d3789;--color-accent-2-900:#16295f}
-.btn-primary{background:var(--color-accent) !important;border-color:var(--color-accent) !important;color:#fff !important}
-.btn-primary:hover{background:var(--color-accent-600) !important;border-color:var(--color-accent-600) !important}
-.corner{display:none !important}
-.heroframe > .corner{display:inline !important;color:var(--color-accent-400)}
-.bp{position:relative;border:1px solid var(--color-neutral-400)}
-.navrow > a,.navrow > .btn{white-space:nowrap;flex:none}
-@media (max-width:1000px){.triple{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
-@media (max-width:680px){.triple{grid-template-columns:minmax(0,1fr) !important}}
-@media (max-width:1280px){.navrow > a.secanchor{display:none}}
-@media (max-width:880px){.trio{grid-template-columns:minmax(0,1fr) !important}}
-@media (max-width:880px){.duo{grid-template-columns:minmax(0,1fr) !important}.duo > div{border-right:none !important}}
-@media (max-width:1120px){.quad{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
-@media (max-width:660px){.quad{grid-template-columns:minmax(0,1fr) !important}}
-@media (max-width:740px){.trust-rail{display:none !important}.trust-rail-mobile{display:block !important}}
-body{margin:0;background:var(--color-bg);font-family:var(--font-body);color:var(--color-text)}
-a{color:var(--color-accent-700);text-decoration:none}
-a:hover{color:var(--color-accent-900)}
-.k{font-family:var(--font-heading);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-neutral-600)}
-.h1{font-family:var(--font-heading);font-weight:600;font-size:clamp(44px,5.2vw,76px);line-height:1;letter-spacing:-.01em;margin:0}
-.h2{font-family:var(--font-heading);font-weight:600;font-size:clamp(32px,3.2vw,46px);line-height:1.04;margin:0}
-.h3{font-family:var(--font-heading);font-weight:600;font-size:24px;line-height:1.1;margin:0}
-.lead{font-size:18.5px;line-height:1.6;color:var(--color-neutral-700);text-wrap:pretty;margin:0}
-.p{font-size:16px;line-height:1.62;text-wrap:pretty;margin:0}
-.sec{max-width:1280px;margin:0 auto;padding:0 40px}
-.mono{font-family:ui-monospace,monospace;font-size:12.5px;letter-spacing:.06em}
-.bl{position:relative;border:1px solid var(--color-neutral-400)}
-.stepbtn{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--color-neutral-300);padding:0;cursor:pointer;font-family:var(--font-body);color:var(--color-text);transition:background .14s}
-.stepbtn:hover{background:var(--color-accent-100)}
-.stepbtn:focus-visible{outline:2px solid var(--color-accent);outline-offset:-2px}
-.stepbtn:last-of-type{background:var(--color-accent-200)}
-.stepbtn:last-of-type:hover{background:var(--color-accent-300)}
-.steprow{display:grid;grid-template-columns:26px 1fr;gap:11px;align-items:baseline;padding:13px 18px}
-.stepnote{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}
-.stepbtn:hover .stepnote,.stepbtn:focus-visible .stepnote{grid-template-rows:1fr}
-.stepnote>span{overflow:hidden;display:block}
-.hovstrip .reveal{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
-.hovstrip:hover .reveal,.hovstrip:focus-within .reveal{grid-template-rows:1fr}
-.hovstrip .reveal{grid-template-rows:1fr !important}
-.hovplus{display:none}
-.hovstrip>div:first-child{cursor:default !important}
-.reveal>div{overflow:hidden}
-.hovstrip>div:first-child{transition:background .14s}
-.hovstrip:hover>div:first-child{background:var(--color-accent-100)}
-.hovstrip:hover .hovplus{color:var(--color-accent-700)}
-.hovstrip:focus-visible{outline:2px solid var(--color-accent);outline-offset:-2px}
-.bullet{display:grid;grid-template-columns:13px 1fr;gap:13px;align-items:start;font-size:16px;line-height:1.55}
-.tick{width:13px;height:13px;border:1px solid var(--color-accent-700);margin-top:5px}
-.cell{padding:28px 30px;border-right:1px solid var(--color-neutral-400);border-bottom:1px solid var(--color-neutral-400)}
+body{margin:0;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#0E1320;background:#FFFFFF}
+a{color:#2B46D1;text-decoration:none}a:hover{color:#1A2FA0}
+.seg{font:600 15px 'IBM Plex Sans',sans-serif;padding:10px 18px;border-radius:999px;border:0;background:transparent;color:#B8C2E0;cursor:pointer;min-height:44px}
+.seg[aria-pressed="true"]{background:#FFFFFF;color:#0A1433}
+.dot{width:10px;height:10px;border-radius:999px;border:0;background:#C5CCDD;padding:0;cursor:pointer}
+.dot[data-active="true"]{background:#3451E6;width:28px}
+.faqq{width:100%;display:flex;justify-content:space-between;align-items:center;gap:24px;background:none;border:0;padding:24px 0;font:600 19px 'IBM Plex Sans',sans-serif;color:#0E1320;text-align:left;cursor:pointer}
+
 </style>
-</helmet>
+<style id="audit-platform-style">#platforms{background:#fff!important;border-top:0!important}#platforms .sec{max-width:none;padding:100px 80px!important}#platforms .duo{gap:24px;border:0!important;scroll-margin-top:30px}#platforms .duo>div{border:1px solid #DCE1EC!important;border-radius:20px;background:#fff}#platforms .quad{border:0!important;background:#fff!important;gap:24px}#platforms .cell{border:1px solid #DCE1EC!important;border-radius:20px;background:#fff}#platforms .k{color:#3451E6}#platforms .duo>div:last-child{background:#16295f!important;color:#fff!important}#platforms .h2{font:700 60px/1 'Barlow Condensed',sans-serif}@media(max-width:1100px){#platforms .sec{padding:72px 32px!important}}@media(max-width:760px){#platforms .sec{padding:56px 20px!important}#platforms .h2{font-size:44px!important}}</style></helmet>
+<div style="width: 100%; min-height: 0; background: #FFFFFF; display: flex; flex-direction: column; overflow: hidden">
 
-<template id="__bundler_thumbnail" data-bg-color="#5980a6">
-  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
-    <rect width="1200" height="800" fill="#5980a6"></rect>
-    <rect x="150" y="160" width="410" height="480" fill="#f2f2f3" stroke="#1d2431" stroke-width="6"></rect>
-    <rect x="190" y="210" width="300" height="34" fill="#1d2431"></rect>
-    <rect x="190" y="268" width="240" height="12" fill="#c9cfd9"></rect>
-    <rect x="190" y="302" width="240" height="12" fill="#c9cfd9"></rect>
-    <rect x="190" y="370" width="150" height="40" fill="#5980a6"></rect>
-    <rect x="640" y="160" width="410" height="480" fill="#1d2431"></rect>
-    <circle cx="845" cy="370" r="88" fill="#5980a6"></circle>
-  </svg>
-</template>
+<!-- NAV -->
+<header style="height: 76px; flex-shrink: 0; background: #0A1433; display: flex; align-items: center; justify-content: space-between; padding: 0 80px; border-bottom: 1px solid #1C2A5C">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="https://chainpass.io/assets/chainpass-logo.png" alt="ChainPass" width="190" height="47" style="display: block; width: 190px; height: auto; filter: brightness(0) invert(1)">
+</div>
+<nav aria-label="Main" style="display:flex;align-items:center;justify-content:flex-end;gap:20px;flex-wrap:wrap"><a href="https://chainpass.io/index.html" style="color:#E4E9F7;font-size:15px;font-weight:500">Home</a><a href="https://chainpass.io/api.html" style="color:#E4E9F7;font-size:15px;font-weight:500">API</a><a href="https://chainpass.io/faq.html" style="color:#E4E9F7;font-size:15px;font-weight:500">FAQ</a><a href="#signup" style="display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:999px;background:#3451E6;color:#fff;font-size:14px;font-weight:600;white-space:nowrap">Platform sign-up</a><a href="https://chainpass.io/coming-soon/get-your-vai.html" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border:1px solid #8FA8FF;border-radius:999px;background:#17254D;color:#fff;font-size:14px;font-weight:600;white-space:nowrap">Get your V.A.I.</a></nav>
+<div style="display: flex; align-items: center; gap: 20px">
 
-<div>
-
-  <div style="border-bottom:1px solid var(--color-neutral-400);background:var(--color-bg);position:sticky;top:0;z-index:20">
-    <div class="sec" style="display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px">
-      <img src="assets/chainpass-logo.png" alt="ChainPass" style="height:30px;width:117px;object-fit:contain;display:block">
-      <div class="navrow" style="display:flex;gap:18px;align-items:center;justify-content:flex-end">
-        <a class="k secanchor" href="#how" style="color:var(--color-neutral-700)">How it works</a>
-        <a class="k secanchor" href="#platforms" style="color:var(--color-neutral-700)">Platforms</a>
-        <a class="k secanchor" href="#individuals" style="color:var(--color-neutral-700)">Individuals</a>
-        <a class="k secanchor" href="#cases" style="color:var(--color-neutral-700)">Case studies</a>
-        <a class="k secanchor" href="#compliance" style="color:var(--color-neutral-700)">Compliance</a>
-        <a class="btn btn-secondary" href="index.html" style="margin-left:8px;background:var(--color-accent-100)">Home</a>
-        <a class="btn btn-secondary" href="features.html" style="background:var(--color-accent-100)">Features</a>
-        <a class="btn btn-secondary" href="api.html" style="background:var(--color-accent-100)">API</a>
-        <a class="btn btn-secondary" href="faq.html" style="background:var(--color-accent-100)">FAQ</a>
-        <span style="display:flex;align-items:center;gap:12px;margin-left:10px;padding-left:20px;border-left:1px solid var(--color-neutral-400)">
-          <span class="k" style="color:var(--color-neutral-700)">Get Your VAI</span>
-          <a class="btn btn-primary" href="#signup">For Platforms</a>
-          <a class="btn btn-primary" href="get-your-vai.html">For Individuals</a>
-        </span>
-      </div>
-    </div>
-  </div>
-
-  <div style="border-bottom:1px solid var(--color-neutral-400)">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(470px,1fr));align-items:stretch">
-      <div style="display:flex;flex-direction:column;justify-content:center;gap:28px;padding:96px 44px 88px">
-        <h1 class="h1" style="font-size:clamp(50px,5vw,80px);line-height:.98;text-transform:uppercase;letter-spacing:.004em"><strong>V.A.I.</strong> zero knowledge architecture</h1>
-        <div style="font-family:var(--font-heading);font-weight:700;font-size:clamp(21px,2vw,28px);line-height:1.25;color:var(--color-accent-700);max-width:34ch;text-wrap:balance">Eliminate Data Liability. Elevate the Platform Experience. Guarantee User Anonymity.</div>
-        <p class="lead" style="max-width:54ch">V.A.I. technology removes a platform&rsquo;s cost and liability of holding client data, delivers an unmatched user experience, and guarantees user anonymity &mdash; because V.A.I. platforms can&rsquo;t expose what they never store.</p>
-        <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:2px">
-          <a class="btn btn-primary" href="#platforms" style="padding:16px 36px;font-size:15px">For Platforms</a>
-          <a class="btn btn-secondary" href="#plans" style="padding:16px 36px;font-size:15px">Get a VAI</a>
-        </div>
-        <div class="mono" style="font-size:11.5px;color:var(--color-neutral-600)">Zero-knowledge architecture &mdash; patent pending</div>
-      </div>
-      <div style="position:relative;min-height:640px;border-left:1px solid var(--color-neutral-400);background:#0d2b2a">
-        <img src="assets/hero-vai-78yug8.png" alt="A verified person and her VAI number" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-    </div>
-  </div>
-
-  <div style="border-top:1px solid var(--color-neutral-300);border-bottom:1px solid var(--color-neutral-300);background:#ffffff">
-    <div class="sec" style="padding-top:28px;padding-bottom:24px">
-      <div style="font-family:var(--font-heading);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-align:center;color:var(--color-text);margin-bottom:22px">VERIFICATION, COMPLIANCE, AND PRIVACY INFRASTRUCTURE</div>
-      <div class="trust-rail" style="display:grid;grid-template-columns:1fr auto 1fr auto 1.4fr;align-items:start">
-        <div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 24px">
-          <span style="font-family:var(--font-heading);font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--color-neutral-600);white-space:nowrap">IDENTITY PROVIDERS · LAUNCH &amp; EXPANSION</span>
-          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center">
-            <img src="assets/logo-veriff.png" alt="Veriff" style="height:36px;width:auto;object-fit:contain;display:block;border-radius:3px">
-            <img src="assets/logo-idenfy.png" alt="iDenfy" style="height:36px;width:auto;object-fit:contain;display:block;border-radius:3px">
-            <img src="assets/logo-complycube.png" alt="ComplyCube" style="height:36px;width:auto;object-fit:contain;display:block;border-radius:3px">
-          </div>
-        </div>
-        <div style="width:1px;align-self:stretch;background:var(--color-neutral-300)"></div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 24px">
-          <span style="font-family:var(--font-heading);font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--color-neutral-600);white-space:nowrap">SCREENING · LAUNCH &amp; EXPANSION</span>
-          <img src="assets/logo-offenders.png" alt="Offenders.io" style="height:36px;width:auto;object-fit:contain;display:block;border-radius:3px">
-        </div>
-        <div style="width:1px;align-self:stretch;background:var(--color-neutral-300)"></div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 24px">
-          <span style="font-family:var(--font-heading);font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--color-neutral-600);white-space:nowrap">CURRENT INFRASTRUCTURE</span>
-          <div style="display:flex;align-items:center;gap:14px">
-            <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;color:var(--color-accent-900)">Hetzner</span>
-            <img src="assets/logo-supabase.png" alt="Supabase" style="height:36px;width:auto;object-fit:contain;display:block;border-radius:3px">
-            <a href="https://proton.me/mail" target="_blank" rel="noopener noreferrer" aria-label="Visit Proton Mail"><img src="assets/logo-protonmail.png" alt="Proton Mail" style="height:36px;width:auto;object-fit:contain;display:block"></a>
-            <a href="https://mysudo.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit MySudo"><img src="assets/logo-mysudo.png" alt="MySudo" style="height:40px;width:auto;object-fit:contain;display:block;border-radius:3px"></a>
-          </div>
-        </div>
-      </div>
-      <div class="trust-rail-mobile" style="display:none">
-        <div style="display:flex;flex-direction:column;gap:22px;align-items:center">
-          <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
-            <span style="font-family:var(--font-heading);font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--color-neutral-600)">IDENTITY PROVIDERS · LAUNCH &amp; EXPANSION</span>
-            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center">
-              <img src="assets/logo-veriff.png" alt="Veriff" style="height:30px;width:auto;object-fit:contain;border-radius:3px">
-              <img src="assets/logo-idenfy.png" alt="iDenfy" style="height:30px;width:auto;object-fit:contain;border-radius:3px">
-              <img src="assets/logo-complycube.png" alt="ComplyCube" style="height:30px;width:auto;object-fit:contain;border-radius:3px">
-            </div>
-          </div>
-          <div style="width:50px;height:1px;background:var(--color-neutral-400)"></div>
-          <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
-            <span style="font-family:var(--font-heading);font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--color-neutral-600)">SCREENING · LAUNCH &amp; EXPANSION</span>
-            <img src="assets/logo-offenders.png" alt="Offenders.io" style="height:30px;width:auto;object-fit:contain;border-radius:3px">
-          </div>
-          <div style="width:50px;height:1px;background:var(--color-neutral-400)"></div>
-          <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
-            <span style="font-family:var(--font-heading);font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--color-neutral-600)">CURRENT INFRASTRUCTURE</span>
-            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center">
-              <span style="font-family:var(--font-heading);font-size:15px;font-weight:600;color:var(--color-accent-900)">Hetzner</span>
-              <img src="assets/logo-supabase.png" alt="Supabase" style="height:30px;width:auto;object-fit:contain;border-radius:3px">
-              <a href="https://proton.me/mail" target="_blank" rel="noopener noreferrer" aria-label="Visit Proton Mail"><img src="assets/logo-protonmail.png" alt="Proton Mail" style="height:30px;width:auto;object-fit:contain"></a>
-              <a href="https://mysudo.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit MySudo"><img src="assets/logo-mysudo.png" alt="MySudo" style="height:34px;width:auto;object-fit:contain;border-radius:3px"></a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <div id="how" class="sec" style="padding-top:88px;padding-bottom:88px">
-    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:44px;flex-wrap:wrap;margin-bottom:36px">
-      <div style="max-width:56ch">
-        <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:18px"><span style="font-family:var(--font-heading);font-weight:600;font-size:46px;line-height:1;color:var(--color-accent)">02</span><span class="k" style="font-size:12.5px;letter-spacing:.24em">How it works</span></div>
-        <h2 class="h2">KYC SECURE + CHAINPASS PRIVACY</h2>
-      </div>
-      <p class="lead" style="max-width:54ch">KYC is the most secure verification process available, verifying a government ID and using a live photo to verify that the information belongs to the person submitting it. ChainPass uses the same secure technology but keeps only that verified photo&mdash;the one photo that proves your user is real. No data, not even your user&rsquo;s name.</p>
-    </div>
-
-    <div class="blueprint bl" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr))">
-      <div style="border-right:1px solid var(--color-neutral-400);display:flex;flex-direction:column;min-width:0">
-        <div class="k" style="padding:17px 20px;border-bottom:1px solid var(--color-neutral-400);background:var(--color-neutral-100);display:flex;justify-content:space-between;gap:12px">
-          <span>The step, in detail</span>
-          <span style="color:var(--color-accent-700)">{{ activeLabel }}</span>
-        </div>
-        <div style="position:relative;flex:1;min-height:404px;background:var(--color-accent-900);color:var(--color-bg);display:flex;flex-direction:column;justify-content:center;padding:36px 38px;overflow:hidden">
-          <div style="position:absolute;top:24px;right:30px;font-family:var(--font-heading);font-weight:600;font-size:150px;line-height:1;color:var(--color-accent-800);pointer-events:none">{{ activeN }}</div>
-          <div style="position:relative;display:flex;flex-direction:column;gap:14px;max-width:44ch">
-            <div class="k" style="color:var(--color-accent-300)">Step {{ activeN }} of 10</div>
-            <div style="font-family:var(--font-heading);font-weight:600;font-size:clamp(26px,2.4vw,36px);line-height:1.08">{{ activeTitle }}</div>
-            <p class="p" style="color:var(--color-accent-100);font-size:16.5px">{{ activeNote }}</p>
-          </div>
-        </div>
-        <div style="border-top:1px solid var(--color-neutral-400);padding:15px 20px;display:flex;gap:5px;align-items:center">
-          <sc-for list="{{ steps }}" as="s" hint-placeholder-count="10">
-            <div style="flex:1;height:6px;background:{{ s.bar }}"></div>
-          </sc-for>
-        </div>
-      </div>
-      <div style="display:flex;flex-direction:column;min-width:0">
-        <div class="k" style="padding:17px 20px;border-bottom:1px solid var(--color-neutral-400)">The ten steps</div>
-        <sc-for list="{{ steps }}" as="s" hint-placeholder-count="10">
-          <button class="stepbtn" onClick="{{ s.pick }}" onMouseEnter="{{ s.pick }}" style="position:relative">
-            <span style="position:absolute;inset:0;pointer-events:none;background:var(--color-accent-100);opacity:{{ s.on }};transition:opacity .14s"></span>
-            <span class="steprow" style="position:relative">
-              <span class="mono" style="font-size:11px;color:var(--color-accent-700);opacity:{{ s.nop }}">{{ s.n }}</span>
-              <span style="display:flex;flex-direction:column;min-width:0">
-                <span style="font-family:var(--font-heading);font-size:16px;font-weight:600;line-height:1.15">{{ s.title }}</span>
-                <span class="stepnote"><span style="font-size:12.5px;line-height:1.42;color:var(--color-neutral-700);margin-top:5px">{{ s.note }}</span></span>
-              </span>
-            </span>
-          </button>
-        </sc-for>
-        <div style="padding:22px 20px;display:flex;gap:9px;align-items:center;flex-wrap:wrap">
-          <span class="mono" style="color:var(--color-neutral-600)">Platform</span>
-          <span class="mono" style="color:var(--color-neutral-400)">&rarr;</span>
-          <span class="mono" style="color:var(--color-accent-700)">ChainPass</span>
-          <span class="mono" style="color:var(--color-neutral-400)">&rarr;</span>
-          <span class="mono" style="color:var(--color-neutral-600)">KYC provider</span>
-          <span class="mono" style="color:var(--color-neutral-400)">&rarr;</span>
-          <span class="mono" style="color:var(--color-accent-700)">VAI</span>
-          <span class="mono" style="color:var(--color-neutral-400)">&rarr;</span>
-          <span class="mono" style="color:var(--color-neutral-600)">Platform confirmation</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="platforms" style="border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">
-    <div class="sec" style="padding-top:86px;padding-bottom:86px">
-      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:44px;flex-wrap:wrap;margin-bottom:38px">
-        <div style="max-width:56ch">
-          <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:18px"><span style="font-family:var(--font-heading);font-weight:600;font-size:46px;line-height:1;color:var(--color-accent)">03</span><span class="k" style="font-size:12.5px;letter-spacing:.24em">For platforms</span></div>
-          <h2 class="h2">Why V.A.I.&rsquo;s Zero-Knowledge Architecture Is Right for Your Platform</h2>
-        </div>
-      </div>
-      <div class="quad" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--color-neutral-400);border-left:1px solid var(--color-neutral-400)">
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">01</div><p class="p">No personal identity data stored by the platform</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">02</div><p class="p">No facial-recognition or KYC infrastructure to build or maintain</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">03</div><p class="p">Simple integration with minimal IT overhead</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">04</div><p class="p">Verification configured to your platform&rsquo;s requirements</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">05</div><p class="p">Live face checks designed to prevent fake, shared, or impersonated account use</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">06</div><p class="p">Layered recovery begins with a live face match and continues through recovery credentials</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">07</div><p class="p">Email access alone cannot complete ChainPass recovery</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">08</div><p class="p">Fewer support requests for account access and recovery</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">09</div><p class="p">Lower identity-data exposure and related operating costs</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">10</div><p class="p">No integration or platform fees&mdash;the credential holder pays</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">11</div><p class="p">Offer V.A.I. alongside your existing login</p></div>
-        <div class="cell"><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1;color:var(--color-accent-300);margin-bottom:12px">12</div><p class="p">Administer face-authenticated agreements, declarations, transactions, and authorizations</p></div>
-      </div>
-      <div style="border:1px solid var(--color-accent-900);background:var(--color-accent-900);color:var(--color-bg);padding:38px 34px;display:flex;align-items:center;justify-content:space-between;gap:36px;flex-wrap:wrap;border-top:none">
-        <div style="display:flex;flex-direction:column;gap:10px;min-width:0">
-          <div class="k" style="color:var(--color-accent-200)">Context</div>
-          <div style="font-family:var(--font-heading);font-size:clamp(30px,3.4vw,52px);font-weight:600;line-height:1.02;max-width:22ch">$4.99 million</div>
-        </div>
-        <p class="p" style="max-width:48ch;color:var(--color-accent-100);font-size:16px">The global average cost of a data breach in IBM&rsquo;s 2026 study. ChainPass platforms hold no personal identity data. Context, not a promise of savings.</p>
-      </div>
-
-    </div>
-  </div>
-
-  <div id="individuals" class="sec" style="padding-top:86px;padding-bottom:86px">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:56px;align-items:start">
-      <div style="display:flex;flex-direction:column;gap:22px">
-        <div style="display:flex;align-items:baseline;gap:16px"><span style="font-family:var(--font-heading);font-weight:600;font-size:46px;line-height:1;color:var(--color-accent)">04</span><span class="k" style="font-size:12.5px;letter-spacing:.24em">For individuals</span></div>
-        <h2 class="h2">For Users, <strong>V.A.I.</strong> Means Greater Trust, Stronger Security, and a Better Experience.</h2>
-        <a class="btn btn-primary" href="#plans" style="padding:15px 32px;font-size:15px;align-self:flex-start;margin-top:6px">Get a V.A.I.</a>
-      </div>
-      <div class="blueprint bl" style="padding:32px 34px;display:flex;flex-direction:column;gap:18px">
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">01</span><span style="font-size:15.5px;line-height:1.5">Your personal information cannot be sold by a platform that never receives it</span></div>
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">02</span><span style="font-size:15.5px;line-height:1.5">Verified users&mdash;not bots</span></div>
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">03</span><span style="font-size:15.5px;line-height:1.5">Genuine interactions without spam accounts</span></div>
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">04</span><span style="font-size:15.5px;line-height:1.5">No passwords to create, remember, or reset</span></div>
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">05</span><span style="font-size:15.5px;line-height:1.5">Protection from account takeover</span></div>
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">06</span><span style="font-size:15.5px;line-height:1.5">Faster registration with fewer forms and less personal data</span></div>
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">07</span><span style="font-size:15.5px;line-height:1.5">No additional fee to use your V.A.I. on participating platforms</span></div>
-        <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">08</span><span style="font-size:15.5px;line-height:1.5">Create face-authenticated agreements with platforms and other verified users</span></div>
-      </div>
-    </div>
-      <div style="border:1px solid var(--color-accent-900);background:var(--color-accent-900);color:var(--color-bg);padding:38px 34px;display:flex;align-items:center;justify-content:space-between;gap:36px;flex-wrap:wrap;margin-top:44px">
-        <div style="display:flex;flex-direction:column;gap:10px;min-width:0">
-          <div class="k" style="color:var(--color-accent-200)">Context</div>
-          <div style="font-family:var(--font-heading);font-size:clamp(30px,3.4vw,52px);font-weight:600;line-height:1.02;max-width:22ch">1.3 million identity theft reports in 2025</div>
-        </div>
-        <p class="p" style="max-width:48ch;color:var(--color-accent-100);font-size:16px">Filed with the FTC, with related fraud losses above $15.8 billion. Every platform holding a user&rsquo;s identity file is one more place it can be stolen from. A <strong style="color:var(--color-bg)">VAI</strong> means one less copy in circulation. Context, not a promise of protection.</p>
-      </div>
-  </div>
-
-  <div id="cases" class="sec" style="padding-top:86px;padding-bottom:86px">
-    <div style="margin-bottom:38px;max-width:56ch">
-      <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:18px"><span style="font-family:var(--font-heading);font-weight:600;font-size:46px;line-height:1;color:var(--color-accent)">05</span><span class="k" style="font-size:12.5px;letter-spacing:.24em">Case studies &middot; Compliance</span></div>
-      <h2 class="h2">ChainPass Provides the Technology. Your Platform Defines the Experience.</h2>
-      <p class="p" style="max-width:64ch;margin-top:14px;color:var(--color-neutral-700)"><strong>Two Business Models. One V.A.I. Technology.</strong> However your platform uses V.A.I. technology, every user is verified and compliant with your platform&rsquo;s requirements.</p>
-    </div>
-    <div class="duo" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:stretch">
-
-      <div class="blueprint bl" style="min-width:0;border:1px solid var(--color-neutral-400);display:flex;flex-direction:column;background:var(--color-bg)">
-        <div style="padding:18px 24px;border-bottom:1px solid var(--color-neutral-400);background:var(--color-accent-100);display:flex;align-items:baseline;gap:14px"><span class="k" style="color:var(--color-accent-700)">05A</span><span style="font-family:var(--font-heading);font-weight:700;font-size:24px;line-height:1;text-transform:uppercase;letter-spacing:.06em;color:var(--color-accent-800)">Case studies</span></div>
-        <div class="halves" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start">
-        <div class="hovstrip" style="border-top:1px solid var(--color-neutral-400);border-right:1px solid var(--color-neutral-400);min-width:0" tabindex="0">
-          <div style="padding:17px 20px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;cursor:pointer">
-            <span style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-family:var(--font-heading);font-weight:600;font-size:21px;line-height:1;color:var(--color-accent-700)">Vairify</span><span class="k">Anonymity With Accountability</span></span>
-            <span class="hovplus" style="font-family:var(--font-heading);font-size:20px;line-height:1;color:var(--color-accent)">+</span>
-          </div>
-          <div class="reveal"><div>
-            <div style="padding:2px 24px 26px">
-              <p class="p" style="margin-bottom:14px;max-width:52ch">Vairify uses <strong>V.A.I.</strong> technology to protect user anonymity while maintaining a verified record of activity within its community.</p>
-              <div class="k" style="margin-bottom:2px">Walkthrough &middot; How Vairify Uses V.A.I.</div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">01</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Special Requirements</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Law-enforcement declaration</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Background screening</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">02</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Binding Agreements</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Mutual-consent agreements</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">03</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Platform Protocol</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Every binding request or agreement requires confirmation through a live facial scan.</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">04</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">User Anonymity</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Guaranteed by ChainPass. Vairify never receives or stores user identity. Its policy is to protect anonymity and not authorize identity disclosure. Its international structure and ChainPass&rsquo;s zero-knowledge architecture add further separation between a user&rsquo;s verified identity and the platform.</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">05</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Platform Disclosure Policy</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Vairify does not authorize the release of user identity. Based in Colombia, its international structure further limits exposure to any single jurisdiction.</span>
-                </span>
-              </div>
-            </div>
-          </div></div>
-        </div>
-        <div class="hovstrip" style="border-top:1px solid var(--color-neutral-400);min-width:0" tabindex="0">
-          <div style="padding:17px 20px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;cursor:pointer">
-            <span style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-family:var(--font-heading);font-weight:600;font-size:21px;line-height:1;color:var(--color-accent-700)">AV Chexx</span><span class="k">Age Compliance</span></span>
-            <span class="hovplus" style="font-family:var(--font-heading);font-size:20px;line-height:1;color:var(--color-accent)">+</span>
-          </div>
-          <div class="reveal"><div>
-            <div style="padding:2px 24px 26px">
-              <p class="p" style="margin-bottom:14px;max-width:52ch">AV Chexx provides verified proof of age for the adult-film industry, reducing age-verification liability for studios.</p>
-              <div class="k" style="margin-bottom:2px">Walkthrough &middot; How AV Chexx Uses V.A.I.</div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">01</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Special Requirements</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Signed release authorizing AV Chexx to confirm the user&rsquo;s age to regulatory authorities</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">02</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Platform Protocol</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">The performer submits a <strong>V.A.I.</strong> number. AV Chexx verifies the performer&rsquo;s age and records the confirmation.</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">03</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">User Anonymity</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Guaranteed by ChainPass. AV Chexx never receives or stores your identity during normal use. However, participation requires a signed release authorizing identity disclosure when requested by the appropriate regulatory authorities.</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">04</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Platform Disclosure Policy</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">AV Chexx requires users of its platform to sign a release authorizing the disclosure of their identity to governing authorities when requested for age verification.</span>
-                </span>
-              </div>
-            </div>
-          </div></div>
-        </div>
-        </div>
-      </div>
-
-      <div id="compliance" class="blueprint bl" style="min-width:0;border:1px solid var(--color-neutral-400);display:flex;flex-direction:column;background:var(--color-bg)">
-        <div style="padding:18px 24px;border-bottom:1px solid var(--color-neutral-400);background:var(--color-accent-100);display:flex;align-items:baseline;gap:14px"><span class="k" style="color:var(--color-accent-700)">05B</span><span style="font-family:var(--font-heading);font-weight:700;font-size:24px;line-height:1;text-transform:uppercase;letter-spacing:.06em;color:var(--color-accent-800)">Compliance</span></div>
-        <div class="hovstrip" tabindex="0">
-          <div style="padding:17px 24px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;cursor:pointer">
-            <span style="font-family:var(--font-heading);font-weight:600;font-size:21px;line-height:1.15;color:var(--color-accent-700)">Every <strong>V.A.I.</strong> Arrives Compliant With Your Platform</span>
-            <span class="hovplus" style="font-family:var(--font-heading);font-size:20px;line-height:1;color:var(--color-accent)">+</span>
-          </div>
-          <div class="reveal"><div>
-            <div style="padding:2px 24px 26px">
-              <p class="p" style="margin-bottom:14px;max-width:56ch">Every platform sets its own requirements. When a verified user arrives, ChainPass identifies and administers anything still required for your platform&mdash;at no cost to the user.</p>
-              <div class="k" style="margin-bottom:2px">Walkthrough &middot; Ready For Your Platform</div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">01</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">A Verified V.A.I. Arrives</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">The user is already verified through the V.A.I. ecosystem. Identity verification is not repeated.</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">02</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">Your Requirements Are Checked</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">ChainPass checks the V.A.I. against the specific requirements established by your platform.</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">03</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">ChainPass Completes What Your Platform Requires</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">ChainPass administers any missing declarations, screenings, agreements, or custom requirements on your platform&rsquo;s behalf&mdash;at no cost to the user.</span>
-                </span>
-              </div>
-              <div style="display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:baseline;padding:14px 0 0;border-top:1px solid var(--color-neutral-300)">
-                <span class="mono" style="font-size:12px;color:var(--color-accent-700)">04</span>
-                <span style="display:flex;flex-direction:column;gap:5px">
-                  <span style="font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.2">The User Arrives Compliant</span>
-                  <span style="font-size:14.5px;line-height:1.5;color:var(--color-neutral-700)">Your platform receives confirmation that the user satisfies its requirements without receiving identity data or activity from elsewhere in the ecosystem.</span>
-                </span>
-              </div>
-            </div>
-          </div></div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <div id="plans" style="border-top:1px solid var(--color-neutral-400);background:var(--color-accent-100)">
-    <div class="sec" style="padding-top:86px;padding-bottom:86px">
-      <div style="margin-bottom:38px;max-width:60ch">
-        <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:18px"><span style="font-family:var(--font-heading);font-weight:600;font-size:46px;line-height:1;color:var(--color-accent)">06</span><span class="k" style="font-size:12.5px;letter-spacing:.24em">For individuals</span></div>
-        <h2 class="h2">One V.A.I. for the Entire V.A.I. Ecosystem</h2>
-      </div>
-      <div class="duo" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;background:var(--color-accent-900);color:var(--color-bg)">
-        <div style="display:flex;flex-direction:column;gap:16px;padding:40px 40px;border-right:1px solid var(--color-accent-700)">
-          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:14px">
-            <h3 class="h3" style="font-size:26px">The <strong>V.A.I.</strong></h3>
-            <span class="tag" style="background:var(--color-accent-200);color:var(--color-accent-900);border-color:transparent">For individuals</span>
-          </div>
-          <div style="font-family:var(--font-heading);font-size:58px;font-weight:600;line-height:1">Annual<span style="font-size:16px;font-family:var(--font-body);color:var(--color-accent-300);font-weight:400"> / current price shown at enrollment</span></div>
-          <a class="btn btn-primary" href="get-your-vai.html" style="padding:14px 30px;font-size:15px;align-self:flex-start;margin-top:6px">Get Your V.A.I.</a>
-        </div>
-        <div style="padding:40px 40px">
-          <p class="lead" style="color:var(--color-accent-200);max-width:44ch">Use the same <strong style="color:var(--color-bg)">V.A.I.</strong> across every participating platform. If a platform has additional requirements, ChainPass will update your V.A.I. to meet them at no extra cost.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-  <div id="signup" style="border-top:4px solid #ffffff;background:#000000;color:#ffffff">
-    <div class="sec" style="padding-top:86px;padding-bottom:120px">
-      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:44px;flex-wrap:wrap;margin-bottom:38px">
-        <div style="max-width:38ch">
-          <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:18px"><span style="font-family:var(--font-heading);font-weight:600;font-size:46px;line-height:1;color:#ffffff">07</span><span class="k" style="font-size:12.5px;letter-spacing:.24em;color:#ffffff">Sign up your platform</span></div>
-          <h2 class="h2" style="font-size:clamp(38px,4.4vw,62px)">Schedule a Call.</h2>
-        </div>
-        <p class="lead" style="max-width:52ch;color:#ffffff">There is no integration fee and no platform fee and an extensive suite of APIs. Tell us about your platform and we will walk you through requirements.</p>
-      </div>
-      <form onSubmit="{{ submit }}" style="border:3px solid #ffffff;padding:34px 34px 30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px">
-        <label class="field" style="display:flex;flex-direction:column;gap:7px">
-          <span class="k" style="color:#ffffff">Platform name</span>
-          <input class="input" name="platform" type="text" placeholder="Vairify" style="background:transparent;border:2px solid #ffffff;color:#ffffff;padding:12px 14px;font-family:var(--font-body);font-size:15px">
-        </label>
-        <label class="field" style="display:flex;flex-direction:column;gap:7px">
-          <span class="k" style="color:#ffffff">Website</span>
-          <input class="input" name="website" type="text" placeholder="https://" style="background:transparent;border:2px solid #ffffff;color:#ffffff;padding:12px 14px;font-family:var(--font-body);font-size:15px">
-        </label>
-        <label class="field" style="display:flex;flex-direction:column;gap:7px">
-          <span class="k" style="color:#ffffff">Contact name</span>
-          <input class="input" name="contact" type="text" placeholder="Full name" style="background:transparent;border:2px solid #ffffff;color:#ffffff;padding:12px 14px;font-family:var(--font-body);font-size:15px">
-        </label>
-        <label class="field" style="display:flex;flex-direction:column;gap:7px">
-          <span class="k" style="color:#ffffff">Work email</span>
-          <input class="input" name="email" type="email" placeholder="name@platform.com" style="background:transparent;border:2px solid #ffffff;color:#ffffff;padding:12px 14px;font-family:var(--font-body);font-size:15px">
-        </label>
-        <label class="field" style="display:flex;flex-direction:column;gap:7px;grid-column:1 / -1">
-          <span class="k" style="color:#ffffff">What does your platform need verified?</span>
-          <textarea class="input" name="needs" rows="3" placeholder="Age, identity match, background screening, binding agreements&hellip;" style="background:transparent;border:2px solid #ffffff;color:#ffffff;padding:12px 14px;font-family:var(--font-body);font-size:15px;resize:vertical"></textarea>
-        </label>
-        <div style="grid-column:1 / -1;display:flex;flex-direction:column;align-items:center;gap:14px">
-          <button class="btn btn-primary" type="submit" style="background:#ffffff !important;color:#000000 !important;border:3px solid #ffffff;border-radius:0;padding:16px 36px;font-size:17px;font-weight:600;letter-spacing:.02em">Schedule a call</button>
-          <span style="font-size:14px;color:#ffffff;opacity:{{ sentOpacity }};transition:opacity .2s">{{ sentMsg }}</span>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <div style="border-top:1px solid var(--color-neutral-400);background:var(--color-accent-900);color:var(--color-bg)">
-    <div style="max-width:1280px;margin:0 auto;padding:56px 40px 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:36px">
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <img src="assets/chainpass-logo.png" alt="ChainPass" style="height:26px;width:101px;object-fit:contain;display:block;filter:brightness(0) invert(1)">
-        <div style="font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.05em;color:var(--color-accent-200);max-width:30ch">Verified person. No platform-held identity file.</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:10px">
-        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-accent-200)">Product</div>
-        <a href="index.html" style="color:var(--color-bg);font-size:15px">Home</a>
-        <a href="api.html" style="color:var(--color-bg);font-size:15px">API</a>
-        <a href="faq.html" style="color:var(--color-bg);font-size:15px">FAQ</a>
-        <a href="get-your-vai.html" style="color:var(--color-bg);font-size:15px">Get a VAI</a>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:10px">
-        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-accent-200)">Legal</div>
-        <a href="mailto:support@chainpass.io?subject=ChainPass%20terms" style="color:var(--color-bg);font-size:15px">Request terms</a>
-        <a href="mailto:support@chainpass.io?subject=ChainPass%20privacy%20policy" style="color:var(--color-bg);font-size:15px">Request privacy policy</a>
-        <a href="mailto:platforms@chainpass.io?subject=ChainPass%20security%20materials" style="color:var(--color-bg);font-size:15px">Request security materials</a>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:10px">
-        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-accent-200)">Contact</div>
-        <a href="mailto:platforms@chainpass.io" style="color:var(--color-bg);font-size:15px">platforms@chainpass.io</a>
-        <a href="mailto:support@chainpass.io" style="color:var(--color-bg);font-size:15px">support@chainpass.io</a>
-        <a href="mailto:support@chainpass.io" style="color:var(--color-bg);font-size:15px">Contact us</a>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:10px">
-        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-accent-200)">Connect</div>
-        <a href="mailto:platforms@chainpass.io?subject=ChainPass" style="color:var(--color-bg);font-size:15px">Platform inquiries</a>
-        <a href="mailto:support@chainpass.io?subject=ChainPass" style="color:var(--color-bg);font-size:15px">Support</a>
-      </div>
-    </div>
-    <div style="max-width:1280px;margin:0 auto;padding:0 40px 40px">
-      <div style="border-top:1px solid var(--color-accent-700);padding-top:18px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--color-accent-200)">
-        <span>&copy; 2026 ChainPass. All rights reserved.</span>
-        <span style="font-family:ui-monospace,monospace;letter-spacing:.05em">Patent pending</span>
-      </div>
-    </div>
-  </div>
 
 </div>
+</header>
+
+<!-- HERO -->
+<section style="flex-shrink: 0; background: #0A1433; padding: 72px 80px 96px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 72px; align-items: center" id="hero">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: center; gap: 10px; font: 500 13px 'IBM Plex Mono', monospace; color: #9FB0E8; letter-spacing: 1.5px; text-transform: uppercase">
+<span style="width: 8px; height: 8px; border-radius: 999px; background: #4ADE9B"></span>V.A.I. · Verified Anonymous Identity
+</div>
+<h1 style="margin: 0; font: 700 88px/0.95 'Barlow Condensed', sans-serif; color: #FFFFFF; letter-spacing: -0.5px">V.A.I. ZERO KNOWLEDGE<br><span style="color: #8EA4FF">ARCHITECTURE</span></h1>
+<p id="hero-benefits" style="margin:0;font-size:24px;line-height:1.3;font-weight:700;color:#8EA4FF">Eliminate Data Liability. Elevate the Platform Experience.<br>Guarantee User Anonymity.</p>
+
+<div data-audience="platform">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #C9D1EA; max-width: 560px">ChainPass confirms each user is real with the same KYC check banks use, then keeps only the verified photo. Your platform receives a seven-character V.A.I. number and a decision. Never a name. Never an I.D.</p>
+<div id="hero-audience-buttons" style="display:inline-flex;align-self:flex-start;background:#16224D;border-radius:999px;padding:4px;gap:4px;max-width:100%">
+<a href="#signup" style="display:flex;align-items:center;justify-content:center;text-align:center;background:#FFFFFF;color:#0A1433;font-weight:600;font-size:17px;padding:14px 20px;border-radius:999px">I run a platform</a>
+<a href="https://chainpass.io/coming-soon/get-your-vai.html" style="display:flex;align-items:center;justify-content:center;text-align:center;color:#B8C4E8;font-weight:600;font-size:17px;padding:14px 20px;border-radius:999px;box-shadow:inset 0 0 0 2px #8FA8FF">I'm getting my V.A.I.</a>
+</div>
+
+</div>
+</div>
+<div data-audience="individual" hidden="">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #C9D1EA; max-width: 560px">Verify once and use one V.A.I. on every participating platform. Platforms never receive your name, your I.D. or your photo, and there is no password to create or lose.</p>
+<div style="display: flex; gap: 14px; align-items: center">
+<a href="https://chainpass.io/coming-soon/get-your-vai.html" style="background: #3451E6; color: #FFFFFF; font-weight: 600; font-size: 17px; padding: 16px 26px; border-radius: 8px">How to get a V.A.I.</a>
+<a href="#individuals" style="color: #FFFFFF; font-weight: 600; font-size: 17px; padding: 16px 22px; border-radius: 8px; border: 1px solid #3A4A85">See the platforms</a>
+</div>
+<div style="font-size: 14px; color: #8C97BC">Your annual price is shown before you pay. Enrollment opens with our launch platforms.</div>
+</div>
+</div>
+</div>
+
+<!-- hero visual: credential + video -->
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div id="hero-identity-image" style="position: relative; height: 560px">
+<img src="https://chainpass.io/assets/2ee9c2a73ecf1d66f6a13df288fd877c.png" alt="A verified face paired with its anonymous V.A.I. number, 78Y6UG8" style="width: 100%; height: 560px; object-fit: cover; object-position: center; border-radius: 20px; display: block">
+<div id="hero-verification-plate" style="position: absolute; left: -32px; bottom: -32px; width: 330px; background: #FFFFFF; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 18px 40px rgba(5, 10, 30, 0.35)">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<span style="font: 500 11px 'IBM Plex Mono', monospace; color: #5B6478; letter-spacing: 1.2px">YOUR PLATFORM RECEIVES</span>
+<span style="display: flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; color: #127A57; background: #E7F6EF; padding: 5px 10px; border-radius: 999px"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#127A57" stroke-width="3"><path d="M5 12l5 5L20 7"></path></svg>Verified</span>
+</div>
+<div style="display: flex; flex-direction: column; font-size: 14px">
+<div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #E3E7F0"><span style="color: #3A4256">V.A.I. number</span><span style="font: 500 14px 'IBM Plex Mono', monospace; color: #0E1320">78Y6UG8</span></div>
+<div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #E3E7F0"><span style="color: #3A4256">Legal name</span><span style="color: #5B6478; font-weight: 500">N/A</span></div>
+<div style="display: flex; justify-content: space-between; padding: 10px 0"><span style="color: #3A4256">Government I.D.</span><span style="color: #5B6478; font-weight: 500">N/A</span></div>
+</div>
+</div>
+</div>
+<a href="#videos" style="margin-top: 36px; margin-left: 330px; display: flex; align-items: center; gap: 18px; background: #16224D; border-radius: 16px; padding: 18px 22px; color: #FFFFFF">
+<span style="width: 52px; height: 52px; border-radius: 999px; background: #3451E6; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M8 5v14l11-7z"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600; font-size: 17px">Watch: What is V.A.I.?</span><span style="font-size: 14px; color: #9FB0E8">7 min 57 sec · how your V.A.I. is made</span></span>
+</a>
+</div>
+</section>
+
+<!-- TRUST STRIP -->
+<section style="flex-wrap: wrap; flex-shrink: 0; background: #F4F6FB; border-bottom: 1px solid #DCE1EC; padding: 26px 80px; display: flex; justify-content: space-between; align-items: center; gap: 24px" id="trust">
+<span style="display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: #283048"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3451E6" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>Zero-knowledge architecture</span>
+<span style="display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: #283048"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3451E6" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"></rect><circle cx="9" cy="12" r="2.5"></circle><path d="M14 10h4M14 14h3"></path></svg>ChainPass receives the verified photo</span>
+<span style="display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: #283048"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3451E6" stroke-width="2"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3"></path></svg>ChainPass deletes its copy of the session key after handoff</span>
+<span style="display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: #283048"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3451E6" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>Patent pending</span>
+<span style="display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: #283048"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3451E6" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M8 12h8"></path></svg>No platform fees</span>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="videos" style="flex-shrink: 0; background: #F4F6FB; padding: 110px 80px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: center" class="cp-intro cp-light">
+<!-- Owner-confirmed recovered ChainPass KYC introduction -->
+<div id="chainpass-kyc-introduction" style="display:flex;flex-direction:column;gap:22px">
+<span style="font:500 13px 'IBM Plex Mono',monospace;color:#3451E6;letter-spacing:1.5px">WATCH · INTRODUCTION</span>
+<h2 style="margin:0;font:700 56px/1 'Barlow Condensed',sans-serif;color:#0E1320">KYC explained.</h2>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#3A4256;max-width:520px">A short introduction to the verification behind a ChainPass V.A.I.</p>
+
+</div>
+<video data-designed-cover controls="" playsinline="" preload="none" aria-label="ChainPass KYC introduction" poster="https://vairify.io/splash/video-covers-20261028/FILM-08.jpg" style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101020;border-radius:18px"><source src="https://chainpass.io/assets/website-videos-20261016-redesign/ChainPass-KYC-Narrated-Graphics-v3.mp4?v=6742463b588e" type="video/mp4"></video>
+
+
+
+
+
+</section><section id="creation" class="cp-creation cp-light"><div style="display: flex; flex-direction: column; gap: 22px" class="cp-creation-heading">
+<span style="font: 500 13px 'IBM Plex Mono', monospace; color: #3451E6; letter-spacing: 1.5px">WATCH · V.A.I. CREATION</span>
+<h2 style="margin: 0; font: 700 56px/1 'Barlow Condensed', sans-serif; color: #0E1320">How your V.A.I. is made.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3A4256; max-width: 520px">KYC proves your user is real. ChainPass keeps one photo and a seven-character number. The seven-part creation journey.</p>
+
+
+</div><div class="cp-creation-row"><video data-designed-cover controls="" playsinline="" preload="none" aria-label="03 ChainPass VAI Creation" poster="https://vairify.io/splash/video-covers-20261028/FILM-03.jpg" style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101020;border-radius:18px" id="creation-video"><source src="https://chainpass.io/assets/website-videos-20261016-redesign/03-ChainPass-VAI-Creation-All-Centered-v2.mp4" type="video/mp4"></video><div id="how" class="cp-chapters cp-chapters-linked" aria-label="Video chapters"><div class="cp-chapter"><button type="button" class="cp-chapter-select" data-chapter="0" aria-expanded="true" aria-controls="chapter-description-0" aria-current="true"><span class="cp-chapter-number">01</span><span class="cp-chapter-title">Your users are verified.</span><span class="cp-chapter-chevron" aria-hidden="true">+</span></button><p id="chapter-description-0">KYC validates your user’s government ID and uses a live image to verify the user belongs to that ID, proving your user is real.</p></div><div class="cp-chapter"><button type="button" class="cp-chapter-select" data-chapter="1" aria-expanded="false" aria-controls="chapter-description-1"><span class="cp-chapter-number">02</span><span class="cp-chapter-title">ChainPass keeps the verified photo.</span><span class="cp-chapter-chevron" aria-hidden="true">+</span></button><p id="chapter-description-1" hidden="">From the verification process, ChainPass receives only the verified photo that proves your user is real.</p></div><div class="cp-chapter"><button type="button" class="cp-chapter-select" data-chapter="2" aria-expanded="false" aria-controls="chapter-description-2"><span class="cp-chapter-number">03</span><span class="cp-chapter-title">ChainPass creates the V.A.I. number.</span><span class="cp-chapter-chevron" aria-hidden="true">+</span></button><p id="chapter-description-2" hidden="">A unique seven-character number is linked to the verified photo.</p></div><div class="cp-chapter"><button type="button" class="cp-chapter-select" data-chapter="3" aria-expanded="false" aria-controls="chapter-description-3"><span class="cp-chapter-number">04</span><span class="cp-chapter-title">Photo + number = V.A.I.</span><span class="cp-chapter-chevron" aria-hidden="true">+</span></button><p id="chapter-description-3" hidden="">The verified photo and number form a V.A.I. Your platform uses the number to identify your user. ChainPass uses the photo to confirm that the user presenting that number is the verified user it belongs to.</p></div><div class="cp-chapter"><button type="button" class="cp-chapter-select" data-chapter="4" aria-expanded="false" aria-controls="chapter-description-4"><span class="cp-chapter-number">05</span><span class="cp-chapter-title">Signature Agreement</span><span class="cp-chapter-chevron" aria-hidden="true">+</span></button><p id="chapter-description-4" hidden="">Your platform defines the agreement. ChainPass presents it, records the user’s acceptance, and binds that acceptance to their verified identity and the exact document they accepted.</p></div><div class="cp-chapter"><button type="button" class="cp-chapter-select" data-chapter="5" aria-expanded="false" aria-controls="chapter-description-5"><span class="cp-chapter-number">06</span><span class="cp-chapter-title">Your platform’s requirements</span><span class="cp-chapter-chevron" aria-hidden="true">+</span></button><p id="chapter-description-5" hidden="">You define what your platform needs. ChainPass administers the requirements, connects the results to the verified credential, and supplies the assurance your platform can act on.</p></div><div class="cp-chapter"><button type="button" class="cp-chapter-select" data-chapter="6" aria-expanded="false" aria-controls="chapter-description-6"><span class="cp-chapter-number">07</span><span class="cp-chapter-title">The handoff and your platform’s control</span><span class="cp-chapter-chevron" aria-hidden="true">+</span></button><p id="chapter-description-6" hidden="">ChainPass returns your user to your platform and sends the V.A.I. number and session key through a secure server-to-server handoff. Your platform can now use the V.A.I. to confirm the same user whenever verification is needed.</p></div></div></div></section>
+<div id="platforms" style="border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)" class="cp-dark">
+    <div class="sec" style="padding-top:86px;padding-bottom:86px">
+
+      <!-- Header -->
+      <div style="max-width:60ch;margin-bottom:38px">
+        <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:18px"><span class="k" style="font-size:12.5px;letter-spacing:.24em">For platforms</span></div>
+        <h2 class="h2">Why V.A.I.’s Zero-Knowledge Architecture Is Right for Your Platform</h2>
+        <p class="lead" style="margin-top:16px">A V.A.I. platform can’t expose what it never stores.</p>
+      </div>
+
+      <!-- Part A · Receives / Never receives -->
+      <div id="security" class="duo" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--color-neutral-400)">
+        <div style="background:var(--color-bg);padding:36px 34px;border-right:1px solid var(--color-neutral-400);display:flex;flex-direction:column;gap:22px">
+          <div class="k" style="color:var(--color-accent-700)">Your platform receives</div>
+          <div style="display:flex;flex-direction:column">
+            <div style="display:grid;grid-template-columns:13px 1fr;gap:16px;align-items:start;padding:16px 0;border-top:1px solid var(--color-neutral-300)">
+              <span class="tick" style="margin-top:9px;background:var(--color-accent)"></span>
+              <div><div style="font-family:var(--font-heading);font-weight:600;font-size:28px;line-height:1.1">The user’s V.A.I. number</div><p class="p" style="color:var(--color-neutral-700);margin-top:4px">Identifies your user on your platform.</p></div>
+            </div>
+            <div style="display:grid;grid-template-columns:13px 1fr;gap:16px;align-items:start;padding:16px 0;border-top:1px solid var(--color-neutral-300);border-bottom:1px solid var(--color-neutral-300)">
+              <span class="tick" style="margin-top:9px;background:var(--color-accent)"></span>
+              <div><div style="font-family:var(--font-heading);font-weight:600;font-size:28px;line-height:1.1">A session key</div><p class="p" style="color:var(--color-neutral-700);margin-top:4px">Confirms the verified user is present.</p></div>
+            </div>
+          </div>
+          <div class="mono" style="color:var(--color-accent-700)">That’s it.</div>
+        </div>
+        <div style="background:var(--color-accent-900);color:var(--color-bg);padding:36px 34px;display:flex;flex-direction:column;gap:22px">
+          <div class="k" style="color:var(--color-accent-200)">Your platform never receives</div>
+          <div style="font-family:var(--font-heading);font-weight:600;font-size:clamp(30px,3.2vw,44px);line-height:1.04;max-width:16ch">Any personal information about your user.</div>
+          <div class="mono" style="color:var(--color-accent-200);line-height:2;margin-top:auto">No name · No government ID · No identity documents</div>
+        </div>
+      </div>
+
+      <!-- Part B · The reasons, in four groups -->
+      
+      
+
+      
+
+    </div>
+  </div><section id="pillars" class="cp-light"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:64px 0 22px">
+        <h3 class="h3" style="font-size:clamp(26px,2.4vw,34px)">Verified users — more control — less liability</h3>
+        <span class="mono" style="color:var(--color-neutral-600)">What zero-knowledge gives your platform</span>
+      </div><div class="quad" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--color-neutral-400);border-left:1px solid var(--color-neutral-400);background:var(--color-bg)">
+
+        <div class="cell" style="display:flex;flex-direction:column;gap:18px">
+          <div style="border-bottom:2px solid var(--color-accent);padding-bottom:12px"><span class="k" style="color:var(--color-accent-700)">A</span><div class="h3" style="margin-top:6px">Verified users</div></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">01</span><span class="p">Every user KYC-verified</span></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">02</span><span class="p">Live face check every time—no fake, shared, or impersonated accounts</span></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">03</span><span class="p">Users verify once and never hand your site their ID</span></div>
+        </div>
+
+        <div class="cell" style="display:flex;flex-direction:column;gap:18px">
+          <div style="border-bottom:2px solid var(--color-accent);padding-bottom:12px"><span class="k" style="color:var(--color-accent-700)">B</span><div class="h3" style="margin-top:6px">More control</div></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">04</span><span class="p">Verification set to your rules</span></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">05</span><span class="p">You decide who gets in: grant, enroll, or reject</span></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">06</span><span class="p">Face-authenticated agreements, transactions, and authorizations</span></div>
+        </div>
+
+        <div class="cell" style="display:flex;flex-direction:column;gap:18px">
+          <div style="border-bottom:2px solid var(--color-accent);padding-bottom:12px"><span class="k" style="color:var(--color-accent-700)">C</span><div class="h3" style="margin-top:6px">Less liability</div></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">07</span><span class="p">No personal data stored—nothing to breach</span></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">08</span><span class="p">Account recovery by live face match—fewer support tickets</span></div>
+        </div>
+
+        <div class="cell" style="display:flex;flex-direction:column;gap:18px">
+          <div style="border-bottom:2px solid var(--color-accent);padding-bottom:12px"><span class="k" style="color:var(--color-accent-700)">D</span><div class="h3" style="margin-top:6px">Lower cost</div></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">09</span><span class="p">No KYC to build, run, or pay for—the user pays</span></div>
+          <div style="display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline"><span class="mono" style="font-size:12px;color:var(--color-accent-700)">10</span><span class="p">Adds to your existing login with minimal IT work</span></div>
+        </div>
+      </div></section>
+
+
+
+
+
+<!-- VIDEO CAROUSEL -->
+
+
+<!-- PRIVACY BOUNDARY -->
+
+
+
+<!-- STAT -->
+<section style="flex-shrink: 0; margin: 0 80px; background: #0A1433; border-radius: 20px; padding: 56px 64px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: center" id="stat" class="cp-dark">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font: 700 104px/1 'Barlow Condensed', sans-serif; color: #FFFFFF">$4.99M</span>
+<span style="font-size: 16px; color: #9FB0E8">Global average cost of a data breach · IBM, 2026</span>
+</div>
+<p style="margin: 0; font-size: 22px; line-height: 1.5; color: #E4E9F7">ChainPass platforms hold no personal identity data. There's no identity file to breach or sell from your servers.</p>
+</section>
+
+<!-- API -->
+<section id="api" style="flex-shrink: 0; padding: 120px 80px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 72px; align-items: center" class="cp-light">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<span style="font: 500 13px 'IBM Plex Mono', monospace; color: #3451E6; letter-spacing: 1.5px">FOR DEVELOPERS</span>
+<h2 style="margin: 0; font: 700 56px/1 'Barlow Condensed', sans-serif; color: #0E1320">Enterprise verification. Zero integration fees.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3A4256">Connect your platform with a simple API call. Choose from our extensive API suite to customize your integration.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; font-size: 16px; color: #283048">
+<span><b style="color: #0E1320">Verify</b> · confirm the user presenting the V.A.I.</span>
+<span><b style="color: #0E1320">Authorize</b> · approve actions with a face scan</span>
+<span><b style="color: #0E1320">Administer</b> · let ChainPass run your requirements</span>
+<span><b style="color: #0E1320">Prove</b> · keep permanent agreement records</span>
+</div>
+<a href="https://chainpass.io/api.html" style="align-self: flex-start; font-weight: 600; font-size: 17px; margin-top: 8px; padding: 14px 22px; background: #3451E6; color: #FFFFFF; border-radius: 8px; display: inline-flex">See our APIs →</a>
+</div>
+<div style="background: #0B1024; border-radius: 16px; padding: 32px; font: 400 15px/1.75 'IBM Plex Mono', monospace; color: #C9D1EA; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; justify-content: space-between; font-size: 12px; color: #8C97BC; letter-spacing: 1.5px"><span>REQUEST</span><span>ILLUSTRATIVE</span></div>
+<div style="white-space: pre"><span style="color: #8EA4FF">POST</span> /v1/gate
+{
+  "vai": "78Y6UG8"
+}</div>
+<div style="font-size: 12px; color: #8C97BC; letter-spacing: 1.5px">RESPONSE</div>
+<div style="white-space: pre">{
+  "vai": "78Y6UG8",
+  "action": <span style="color: #6EE7B7">"grant_access"</span>,
+  "requirements": <span style="color: #6EE7B7">"complete"</span>
+}</div>
+<div style="font: 400 14px 'IBM Plex Sans', sans-serif; color: #8C97BC; border-top: 1px solid #1E2748; padding-top: 18px">No name. No photo. No match score. Ever.</div>
+</div>
+</section>
+
+<!-- FOR PLATFORMS -->
+<style>
+#platforms{--color-bg:#f2f2f3;--color-text:#1d1f20;--color-accent:#3e6bf5;--color-accent-100:#eaeefe;--color-accent-200:#ccd8fd;--color-accent-300:#a4b7fa;--color-accent-400:#7b95f8;--color-accent-500:#3e6bf5;--color-accent-600:#2f57d6;--color-accent-700:#2646ae;--color-accent-800:#1d3789;--color-accent-900:#16295f;--color-neutral-100:#f5f5f8;--color-neutral-200:#e7e7ea;--color-neutral-300:#d4d4d7;--color-neutral-400:#b7b7ba;--color-neutral-500:#98989b;--color-neutral-600:#7a7a7d;--color-neutral-700:#5d5d60;--font-heading:"Barlow Condensed",system-ui,sans-serif;--font-body:"Barlow",system-ui,sans-serif}
+@media (max-width:880px){#platforms .duo{grid-template-columns:minmax(0,1fr) !important}#platforms .duo > div{border-right:none !important}}
+@media (max-width:1120px){#platforms .quad{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:660px){#platforms .quad{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:600px){#platforms .sec{padding:0 16px !important}}
+#platforms{margin:0;background:var(--color-bg);font-family:var(--font-body);color:var(--color-text)}
+#platforms .k{font-family:var(--font-heading);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-neutral-600)}
+#platforms .h2{font-family:var(--font-heading);font-weight:600;font-size:clamp(32px,3.2vw,46px);line-height:1.04;margin:0}
+#platforms .h3{font-family:var(--font-heading);font-weight:600;font-size:24px;line-height:1.1;margin:0}
+#platforms .lead{font-size:18.5px;line-height:1.6;color:var(--color-neutral-700);text-wrap:pretty;margin:0}
+#platforms .p{font-size:16px;line-height:1.62;text-wrap:pretty;margin:0}
+#platforms .sec{max-width:1280px;margin:0 auto;padding:0 40px}
+#platforms .mono{font-family:ui-monospace,monospace;font-size:12.5px;letter-spacing:.06em}
+#platforms .tick{width:13px;height:13px;border:1px solid var(--color-accent-700);margin-top:5px}
+#platforms .cell{padding:28px 30px;border-right:1px solid var(--color-neutral-400);border-bottom:1px solid var(--color-neutral-400)}
+</style>
+  
+
+
+
+<!-- CASE STUDIES -->
+<section id="cases" style="flex-shrink: 0; padding: 120px 80px; display: flex; flex-direction: column; gap: 56px" class="cp-light">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 860px">
+<span style="font: 500 13px 'IBM Plex Mono', monospace; color: #3451E6; letter-spacing: 1.5px">CASE STUDIES</span>
+<h2 style="margin: 0; font: 700 60px/1 'Barlow Condensed', sans-serif; color: #0E1320">Two business models. One V.A.I.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3A4256">ChainPass provides the technology. Each platform decides how verified identity is used.</p>
+</div>
+<style>
+.cpv{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);border:1px solid #e3e5ec;border-radius:14px;overflow:hidden;background:#fff;margin:0 0 20px;font-family:'IBM Plex Sans',sans-serif}
+.cpv-media{position:relative;min-height:360px;background:#0b1024;min-width:0}.cpv-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0b1024}
+.cpv-cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:26px 28px;border:0;width:100%;text-align:left;cursor:pointer;color:#fff;font:inherit;background:linear-gradient(180deg,rgba(11,16,36,.15),rgba(11,16,36,.88))}.cpv-cover:focus-visible{outline:3px solid #7b95f8;outline-offset:-3px}
+.cpv-kicker,.cpv-label,.cpv-meta,.cpv-n{font-family:'IBM Plex Mono',monospace}.cpv-kicker,.cpv-label{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}.cpv-kicker{color:#a9b8ff}.cpv-play{width:76px;height:76px;border-radius:50%;background:#3250e4;display:flex;align-items:center;justify-content:center;align-self:center;box-shadow:0 10px 30px #3250e473}.cpv-title{display:block;font:600 clamp(24px,2.4vw,34px)/1.05 'Barlow Condensed',sans-serif}.cpv-meta{display:block;font-size:12px;color:#c9d1f5;margin-top:8px}
+.cpv-side{padding:30px 32px;display:flex;flex-direction:column;gap:20px;min-width:0}.cpv-label,.cpv-n{color:#3250e4}.cpv-h{font:600 28px/1.08 'Barlow Condensed',sans-serif;color:#0f1222;margin:0}.cpv-list{list-style:none;margin:0;padding:0}.cpv-list li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-top:1px solid #e3e5ec;font-size:15px;line-height:1.5;color:#4d5365}.cpv-list li:last-child{border-bottom:1px solid #e3e5ec}.cpv-list b{color:#0f1222}.cpv-n{font-size:12px}
+@media(max-width:900px){.cpv{grid-template-columns:minmax(0,1fr)}.cpv-media{min-height:0;aspect-ratio:16/9}.cpv-side{padding:24px 22px}}@media(max-width:480px){.cpv-cover{padding:18px}.cpv-play{width:60px;height:60px}}
+.cpv-row-title{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}.cpv-badge{font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:1px;padding:6px 10px;border-radius:6px;white-space:nowrap}.cpv-anonymity{color:#3451E6;background:#EEF1FE}.cpv-age{color:#8A4B00;background:#FFF3E0}
+</style>
+<div class="cpv">
+<div class="cpv-media"><video data-designed-cover id="cpv-video" controls="" playsinline="" preload="none" aria-label="ChainPass Case Study" poster="https://vairify.io/splash/video-covers-20261028/FILM-04.jpg"><source src="https://chainpass.io/assets/website-videos-20261016-redesign/04-ChainPass-Case-Study-All-Centered.mp4" type="video/mp4"></video></div>
+<div class="cpv-side"><div class="cpv-label">In this video</div><h3 class="cpv-h">Different requirements. The same foundation.</h3><ol class="cpv-list"><li><span class="cpv-n">01</span><span><span class="cpv-row-title"><b>VAIRIFY</b><span class="cpv-badge cpv-anonymity">Full anonymity</span></span>Protects user anonymity while keeping a verified record of activity inside its community.</span></li><li><span class="cpv-n">02</span><span><span class="cpv-row-title"><b>AV Chexx</b><span class="cpv-badge cpv-age">Age compliance</span></span>Verified proof of age for the adult-film industry, reducing age-verification liability for studios.</span></li><li><span class="cpv-n">03</span><span>One V.A.I. meets both platforms’ requirements.</span></li></ol></div></div>
+
+</section>
+
+<!-- PLATFORM COMPLIANCE -->
+<section id="compliance" style="flex-shrink: 0; background: #F4F6FB; padding: 120px 80px; display: flex; flex-direction: column; gap: 56px" class="cp-light">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 820px">
+<span style="font: 500 13px 'IBM Plex Mono', monospace; color: #3451E6; letter-spacing: 1.5px">PLATFORM COMPLIANCE</span>
+<h2 style="margin: 0; font: 700 60px/1 'Barlow Condensed', sans-serif; color: #0E1320">ChainPass ensures every V.A.I. is compliant with your platform’s requirements.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3A4256">Every platform sets its own requirements. When a verified user arrives, ChainPass identifies and administers anything still required, as a neutral third party.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 12px; padding: 18px 24px; display: flex; flex-direction: column; gap: 4px; flex-shrink: 0"><span style="font: 700 34px/1 'Barlow Condensed', sans-serif; color: #0E1320">$0 to the user</span><span style="font-size: 14px; color: #5B6478">for requirements they're missing</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px"><div style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font: 700 52px/1 'Barlow Condensed', sans-serif; color: #C5CEF7">01</span><h3 style="margin: 0; font: 600 21px 'IBM Plex Sans', sans-serif; color: #0E1320">A verified user arrives</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4256">Identity is already verified through their V.A.I. Your platform’s requirements are not met yet.</p></div><div style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font: 700 52px/1 'Barlow Condensed', sans-serif; color: #C5CEF7">02</span><h3 style="margin: 0; font: 600 21px 'IBM Plex Sans', sans-serif; color: #0E1320">Your requirements are checked</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4256">ChainPass checks the V.A.I. against every requirement your platform has set and identifies what’s missing.</p></div><div style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font: 700 52px/1 'Barlow Condensed', sans-serif; color: #C5CEF7">03</span><h3 style="margin: 0; font: 600 21px 'IBM Plex Sans', sans-serif; color: #0E1320">ChainPass completes what’s missing</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4256">Declarations, screenings, agreements or custom requirements, administered by ChainPass as a neutral third party.</p></div><div style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font: 700 52px/1 'Barlow Condensed', sans-serif; color: #C5CEF7">04</span><h3 style="margin: 0; font: 600 21px 'IBM Plex Sans', sans-serif; color: #0E1320">The user is compliant</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4256">Your platform receives confirmation that every requirement is met. No identity data. No activity from other platforms.</p></div></div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center"><span style="font: 500 12px 'IBM Plex Mono', monospace; color: #5B6478; letter-spacing: 1.2px; margin-right: 8px">EXAMPLES</span><span style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #283048">Law Enforcement Declaration</span><span style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #283048">Background screening</span><span style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #283048">Signed disclosure release</span><span style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #283048">Mutual-consent agreements</span><span style="background: #FFFFFF; border: 1px solid #DCE1EC; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #283048">Your custom requirement</span></div>
+</section>
+
+<!-- FOR INDIVIDUALS -->
+<section id="individuals" style="flex-shrink: 0; background: #0A1433; padding: 120px 80px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 72px" class="cp-dark">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<span style="font: 500 13px 'IBM Plex Mono', monospace; color: #9FB0E8; letter-spacing: 1.5px">FOR INDIVIDUALS</span>
+<h2 style="margin: 0; font: 700 64px/1 'Barlow Condensed', sans-serif; color: #FFFFFF">Your V.A.I. is valid on every V.A.I. platform.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #C9D1EA">VAIRIFY is the first of many participating V.A.I. platforms, with more to follow.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #C9D1EA">Your V.A.I. works across them all. If a platform requires something you haven’t completed, ChainPass guides you through it and adds it to your V.A.I. at no extra cost.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; font-size: 16px; color: #E4E9F7">
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4ADE9B" stroke-width="2.5"><path d="M5 12l5 5L20 7"></path></svg>Your name never reaches a platform</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4ADE9B" stroke-width="2.5"><path d="M5 12l5 5L20 7"></path></svg>No passwords to create or reset</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4ADE9B" stroke-width="2.5"><path d="M5 12l5 5L20 7"></path></svg>Protection from account takeover</span>
+<span style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4ADE9B" stroke-width="2.5"><path d="M5 12l5 5L20 7"></path></svg>No fee to use it on any platform</span>
+</div>
+<div style="display: flex; gap: 14px; align-items: center; margin-top: 8px">
+<a href="https://chainpass.io/get-your-vai.html#platforms" style="background: #3451E6; color: #FFFFFF; font-weight: 600; font-size: 17px; padding: 16px 26px; border-radius: 8px">Get launch updates</a>
+<span style="font-size: 14px; color: #8C97BC">Annual price shown before you pay.</span>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 32px 36px; display: flex; flex-direction: column; align-self: start">
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 18px; border-bottom: 1px solid #E3E7F0"><span style="font: 700 30px 'Barlow Condensed', sans-serif; color: #0E1320">The V.A.I. ecosystem</span><span style="font: 500 12px 'IBM Plex Mono', monospace; color: #5B6478">7 PLATFORMS · MORE JOINING</span></div>
+<div id="vairify" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #E3E7F0"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0E1320">VAIRIFY</span><span style="font-size: 14px; color: #5B6478">Community platform. Anonymity with accountability.</span><span style="font-size: 13px; color: #8A4B00; margin-top: 4px">VAIRIFY sponsors a one-time 48-hour V.A.I. courtesy when live verification opens</span></div></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #E3E7F0"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0E1320">AV Chexx</span><span style="font-size: 14px; color: #5B6478">Verified proof of age for performers.</span></div><a href="https://avchexxx.com/" style="flex-shrink: 0; font: 500 11px 'IBM Plex Mono', monospace; color: #3451E6; background: #EEF1FE; padding: 5px 9px; border-radius: 6px; letter-spacing: 0.8px">LAUNCH UPDATES</a></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #E3E7F0"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0E1320">V.A.I. Vault</span><span style="font-size: 14px; color: #5B6478">Secure storage you open with your V.A.I. and a face scan.</span></div><a href="https://vaivault.io/" style="flex-shrink: 0; font: 500 11px 'IBM Plex Mono', monospace; color: #3451E6; background: #EEF1FE; padding: 5px 9px; border-radius: 6px; letter-spacing: 0.8px">LAUNCH UPDATES</a></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #E3E7F0"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0E1320">Avictria</span><span style="font-size: 14px; color: #5B6478">Premium companion platform with verified users.</span></div><a href="https://avictria.ch/" style="flex-shrink: 0; font: 500 11px 'IBM Plex Mono', monospace; color: #3451E6; background: #EEF1FE; padding: 5px 9px; border-radius: 6px; letter-spacing: 0.8px">LAUNCH UPDATES</a></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #E3E7F0"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0E1320">GFExchange</span><span style="font-size: 14px; color: #5B6478">Where verified providers and clients connect.</span></div><a href="https://gfexchange.ch/" style="flex-shrink: 0; font: 500 11px 'IBM Plex Mono', monospace; color: #3451E6; background: #EEF1FE; padding: 5px 9px; border-radius: 6px; letter-spacing: 0.8px">LAUNCH UPDATES</a></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #E3E7F0"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0E1320">Erotic Kneads</span><span style="font-size: 14px; color: #5B6478">Private, verified exotic-massage platform.</span></div><a href="https://erotickneads.ch/" style="flex-shrink: 0; font: 500 11px 'IBM Plex Mono', monospace; color: #3451E6; background: #EEF1FE; padding: 5px 9px; border-radius: 6px; letter-spacing: 0.8px">LAUNCH UPDATES</a></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #E3E7F0"><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0E1320">The Sure Thing</span><span style="font-size: 14px; color: #5B6478">Dating made simple, with verified users.</span></div><a href="https://www.thesurething.app/" style="flex-shrink: 0; font: 500 11px 'IBM Plex Mono', monospace; color: #3451E6; background: #EEF1FE; padding: 5px 9px; border-radius: 6px; letter-spacing: 0.8px">LAUNCH UPDATES</a></div>
+<span style="font-size: 14px; color: #5B6478; padding-top: 16px">One V.A.I. works on all of them, subject to each platform's requirements.</span>
+</div>
+</section>
+
+<!-- FAQ -->
+
+
+<!-- SIGNUP -->
+<section class="cp-signup-shell cp-light"><section id="signup" style="flex-shrink: 0; margin: 0 80px 120px; background: #F4F6FB; border: 1px solid #DCE1EC; border-radius: 24px; padding: 64px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<span style="font: 500 13px 'IBM Plex Mono', monospace; color: #3451E6; letter-spacing: 1.5px">SIGN UP YOUR PLATFORM</span>
+<h2 style="margin: 0; font: 700 60px/1 'Barlow Condensed', sans-serif; color: #0E1320">Let's talk about your requirements.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3A4256">No integration fee. No platform fee. Tell us what your platform needs verified and we'll walk you through it.</p>
+<div style="font-size: 16px; color: #3A4256">Or email <a href="mailto:platforms@chainpass.io">platforms@chainpass.io</a></div>
+</div>
+<form class="cp-signup-form" style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; color: #283048">Platform name<input name="platform" required="" type="text" style="height: 50px; border: 1px solid #C5CCDD; border-radius: 8px; padding: 0 14px; font-size: 16px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; color: #283048">Website<input name="website" type="url" style="height: 50px; border: 1px solid #C5CCDD; border-radius: 8px; padding: 0 14px; font-size: 16px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; color: #283048">Your name<input name="contact" required="" type="text" style="height: 50px; border: 1px solid #C5CCDD; border-radius: 8px; padding: 0 14px; font-size: 16px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; color: #283048">Work email<input name="email" required="" type="email" style="height: 50px; border: 1px solid #C5CCDD; border-radius: 8px; padding: 0 14px; font-size: 16px; background: #FFFFFF"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; color: #283048">What does your platform need verified?<textarea name="needs" style="height: 110px; border: 1px solid #C5CCDD; border-radius: 8px; padding: 12px 14px; font-size: 16px; background: #FFFFFF; font-family: inherit"></textarea></label>
+<button type="submit" style="align-self: flex-start; background: #3451E6; color: #FFFFFF; font-weight: 600; font-size: 17px; padding: 16px 28px; border-radius: 8px; border: 0; cursor: pointer">Send platform inquiry</button>
+</form>
+</section></section>
+
+<!-- FOOTER -->
+<footer style="flex-grow: 1; background: #0A1433; padding: 64px 80px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; justify-content: space-between; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 340px">
+<img src="https://chainpass.io/assets/chainpass-logo.png" alt="ChainPass" width="190" height="47" style="display: block; width: 190px; height: auto; filter: brightness(0) invert(1)">
+<span style="font-size: 15px; line-height: 1.6; color: #9FB0E8">Verified users. No platform-held identity file.</span>
+</div>
+<div style="display: flex; gap: 88px; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 12px"><span style="font: 500 12px 'IBM Plex Mono', monospace; color: #8C97BC; letter-spacing: 1.5px">PRODUCT</span><a href="#videos" style="color: #E4E9F7">How it works</a><a href="#api" style="color: #E4E9F7">API</a><a href="https://chainpass.io/faq.html" style="color: #E4E9F7">FAQ</a><a href="https://chainpass.io/coming-soon/get-your-vai.html" style="color: #E4E9F7">Get your V.A.I.</a></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><span style="font: 500 12px 'IBM Plex Mono', monospace; color: #8C97BC; letter-spacing: 1.5px">TRUST</span><a href="#security" style="color: #E4E9F7">Security</a><a href="https://chainpass.io/legal/en/chainpass-privacy.html" style="color: #E4E9F7">Privacy policy</a><a href="https://chainpass.io/legal/en/chainpass-terms.html" style="color: #E4E9F7">Terms</a></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><span style="font: 500 12px 'IBM Plex Mono', monospace; color: #8C97BC; letter-spacing: 1.5px">CONTACT</span><a href="mailto:platforms@chainpass.io" style="color: #E4E9F7">platforms@chainpass.io</a><a href="mailto:support@chainpass.io" style="color: #E4E9F7">support@chainpass.io</a></div>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #8C97BC; border-top: 1px solid #1C2A5C; padding-top: 24px"><span>© 2026 ChainPass. All rights reserved.</span><span>Patent pending</span></div>
+</footer>
+</div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440}}">
-const STEPS = [
-  ["A User Arrives at ChainPass", "ChainPass validates the platform entry and presents the current enrollment price."],
-  ["Payment Clears and ChainPass Creates the Session Key", "After payment, ChainPass creates the one-time 30-character session key for the enrollment."],
-  ["The KYC Provider Verifies the User", "The government ID is validated, and a live photo confirms that the ID belongs to that user."],
-  ["The Verified Identity Returns to ChainPass", "The provider returns the verified identity result and image bound to the enrollment. ChainPass does not send that identity to the platform."],
-  ["ChainPass Mints the V.A.I. Number", "A unique seven-character alphanumeric identifier is cryptographically bound to the verified photo, creating a verified anonymous identity."],
-  ["The User Completes ChainPass and Any VAI Platform Requirements", "The user confirms the signature agreement and completes any requirements administered by ChainPass on behalf of the VAI platform they came from. The signature agreement allows VAI platforms to administer binding agreements, declarations, transactions, and authorizations."],
-  ["The User Ratifies With a Facial Scan", "The user confirms an agreement, declaration, transaction, or authorization with a live facial scan. ChainPass compares the scan with the verified photo and confirms the match."],
-  ["ChainPass Completes the Platform Handoff", "The current handoff returns the V.A.I. number, one-time session key, completion status, and affirmed terms reference."],
-  ["The Platform Controls Identity Release", "After the handoff, ChainPass deletes its session key. Any identity release requires the platform\u2019s authorization and submission of its key through ChainPass\u2014the only party authorized to retrieve the identification from the KYC provider."],
-  ["Live Verification Activation", "The verification handlers are built. Production live-image matching becomes available when the facial service and public route are activated."]
-];
-
-const LEAD_ENDPOINT = "";
-
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:8900}}">
 class Component extends DCLogic {
-  state = { active: 0, status: "idle" };
+  constructor(props) {
+    super(props);
+    this.state = { audience: 'platform', slide: 0, open: 0 };
+  }
   renderVals() {
-    const a = this.state.active;
+    var self = this;
+    var slides = [
+      { title: 'What is V.A.I.?', blurb: 'KYC proves your user is real. ChainPass keeps one photo and a seven-character number. The seven-part creation journey.', length: 'Video coming soon', host: 'John' },
+      { title: 'How V.A.I. is made', blurb: 'From the session key to the verified photo: exactly what happens, step by step, and what never leaves the KYC provider.', length: 'Video coming soon', host: 'John' },
+      { title: 'Binding agreements', blurb: 'Every V.A.I. comes with a Signature Agreement, so a face scan can act as a binding electronic signature.', length: 'Video coming soon', host: 'John' },
+      { title: 'Platform requirements', blurb: 'Set your own requirements. ChainPass administers them as a neutral third party, once, for every user.', length: 'Video coming soon', host: 'John' },
+      { title: 'Case study', blurb: 'Two platforms, two business models, one V.A.I.: full anonymity on VAIRIFY, age compliance on AV Chexx.', length: 'Video coming soon', host: 'John' },
+      { title: 'ChainPass handles your compliance requirements', blurb: 'Your platform sets the requirements. ChainPass checks what each user has completed, administers what’s missing, and keeps the supporting records.', length: 'Video coming soon', host: 'John' }
+    ];
+    var s = this.state.slide;
+    var faqsRaw = [
+      { q: 'What does ChainPass cost my platform?', a: 'Nothing. There are no onboarding, integration, API, dashboard, verification or ongoing platform fees. The V.A.I. holder pays.' },
+      { q: 'Does my platform ever receive the user’s identity?', a: 'No. Your platform receives the V.A.I. and the confirmations it requires, never the user’s legal name, government I.D., identity document or verified photograph.' },
+      { q: 'Do we have to replace our existing login?', a: 'No. Offer V.A.I. alongside your existing login, or use it only for the experiences that require verified users.' },
+      { q: 'Can we use ChainPass without building an integration?', a: 'Yes. Platforms can use the ChainPass client dashboard instead of building their own administrative tools.' },
+      { q: 'What does a V.A.I. cost an individual?', a: 'The annual price is set by ChainPass and shown before enrollment begins. Using your V.A.I. on participating platforms costs nothing extra.' }
+    ];
     return {
-      submit: async (e) => {
-        e.preventDefault();
-        const form = e.target && e.target.closest ? (e.target.closest("form") || e.target) : e.target;
-        const data = {};
-        try { new FormData(form).forEach((v, k) => { data[k] = String(v).trim(); }); } catch (_) {}
-        if (!data.email || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(data.email)) {
-          this.setState({ status: "bademail" }); return;
-        }
-        if (!LEAD_ENDPOINT) {
-          const subject = encodeURIComponent("ChainPass platform call request");
-          const body = encodeURIComponent(Object.entries(data).map(([k,v]) => k + ": " + v).join("\n"));
-          window.location.href = "mailto:platforms@chainpass.io?subject=" + subject + "&body=" + body;
-          this.setState({ status: "email" }); return;
-        }
-        this.setState({ status: "sending" });
-        try {
-          const res = await fetch(LEAD_ENDPOINT, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", "Accept": "application/json" },
-            body: JSON.stringify(Object.assign({}, data, {
-              _form: "chainpass-platform-signup",
-              _page: location.pathname.split("/").pop() || "index",
-              _at: new Date().toISOString()
-            }))
-          });
-          if (!res.ok) throw new Error("HTTP " + res.status);
-          this.setState({ status: "ok" });
-        } catch (err) {
-          this.setState({ status: "error" });
-        }
-      },
-      sentOpacity: this.state.status && this.state.status !== "idle" ? 1 : 0,
-      sentMsg: ({
-        sending: "Sending\u2026",
-        ok: "Received. We will call you within one business day.",
-        bademail: "Please enter a valid work email so we can reach you.",
-        email: "Your email app is opening. Send the prepared message to complete your request.",
-        error: "That did not send. Please email platforms@chainpass.io and we will pick it up from there."
-      })[this.state.status] || "",
-      activeLabel: "Step " + (a + 1) + " of 10",
-      activeN: String(a + 1).padStart(2, "0"),
-      activeTitle: STEPS[a][0],
-      activeNote: STEPS[a][1],
-      steps: STEPS.map(([title, note], i) => ({
-        n: String(i + 1).padStart(2, "0"),
-        title, note,
-        on: i === a ? 1 : 0,
-        nop: i === a ? 1 : 0.55,
-        bar: i === a ? "var(--color-accent)" : "var(--color-neutral-300)",
-        pick: () => this.setState({ active: i })
-      }))
+      isPlatform: this.state.audience === 'platform',
+      isIndividual: this.state.audience === 'individual',
+      pPressed: this.state.audience === 'platform' ? 'true' : 'false',
+      iPressed: this.state.audience === 'individual' ? 'true' : 'false',
+      showPlatform: function () { self.setState({ audience: 'platform' }); },
+      showIndividual: function () { self.setState({ audience: 'individual' }); },
+      cur: slides[s],
+      slideCounter: (s + 1) + ' OF ' + slides.length,
+      prev: function () { self.setState({ slide: (s + slides.length - 1) % slides.length }); },
+      next: function () { self.setState({ slide: (s + 1) % slides.length }); },
+      slides: slides.map(function (x, i) { return { title: x.title, active: i === s ? 'true' : 'false', go: function () { self.setState({ slide: i }); } }; }),
+      faqs: faqsRaw.map(function (f, i) {
+        var o = self.state.open === i;
+        return { q: f.q, a: f.a, open: o, expanded: o ? 'true' : 'false', sign: o ? '−' : '+', toggle: function () { self.setState({ open: o ? -1 : i }); } };
+      })
     };
   }
 }
 </script>
-</body>
-</html>
+<script src="https://chainpass.io/assets/cp-inquiry.js"></script>
+
+<link rel="stylesheet" href="./redesign.css?v=20261016-bottom-left-1"><script src="./chapters.js?v=20261016-seven-1"></script><script src="./video-cover-player-20261028.js"></script></body></html>

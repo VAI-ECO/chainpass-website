@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChainPass API | Endpoint Availability and Integration</title>
-<meta name="description" content="Explore the ChainPass API with every endpoint clearly marked Built, Activation Required, or Planned.">
+<meta name="description" content="Explore ChainPass API capabilities, endpoint paths, scope, and integration documentation.">
 <meta property="og:title" content="ChainPass API | Endpoint Availability and Integration">
-<meta property="og:description" content="Explore the ChainPass API with every endpoint clearly marked Built, Activation Required, or Planned.">
+<meta property="og:description" content="Explore ChainPass API capabilities, endpoint paths, scope, and integration documentation.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chainpass.io/api.html">
 <meta name="twitter:card" content="summary">
 <script src="./support.js"></script>
-</head>
+<link rel="stylesheet" href="assets/redesign-secondary.css"></head>
 <body>
 <x-dc>
 <helmet>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="_ds/industry-3c9c6f8e-5061-45eb-82b8-3274dfd0173c/styles.css">
+<link rel="stylesheet" href="assets/cp-enterprise.css">
 <script src="_ds/industry-3c9c6f8e-5061-45eb-82b8-3274dfd0173c/_ds_bundle.js"></script>
 <style>
 :root{--color-accent:#3e6bf5;--color-accent-100:#eaeefe;--color-accent-200:#ccd8fd;--color-accent-300:#a4b7fa;--color-accent-400:#7b95f8;--color-accent-500:#3e6bf5;--color-accent-600:#2f57d6;--color-accent-700:#2646ae;--color-accent-800:#1d3789;--color-accent-900:#16295f;--color-accent-2:#3e6bf5;--color-accent-2-100:#eaeefe;--color-accent-2-200:#ccd8fd;--color-accent-2-300:#a4b7fa;--color-accent-2-400:#7b95f8;--color-accent-2-500:#3e6bf5;--color-accent-2-600:#2f57d6;--color-accent-2-700:#2646ae;--color-accent-2-800:#1d3789;--color-accent-2-900:#16295f}
@@ -45,9 +46,9 @@ a:hover{color:var(--color-accent-900)}
 .subhead{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;text-align:left;background:var(--color-neutral-100);border:none;border-top:1px solid var(--color-neutral-400);padding:15px 26px;cursor:pointer;font-family:var(--font-heading);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-neutral-700);transition:background .14s}
 .subhead:hover{background:var(--color-accent-100)}
 .subhead:focus-visible{outline:2px solid var(--color-accent);outline-offset:-2px}
-.eprow{display:grid;grid-template-columns:78px minmax(220px,1fr) 156px;gap:20px;align-items:baseline;padding:14px 26px;border-top:1px solid var(--color-neutral-300)}
+.eprow{display:grid;grid-template-columns:78px minmax(220px,1fr);gap:20px;align-items:baseline;padding:14px 26px;border-top:1px solid var(--color-neutral-300)}
 .prow{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.7fr);gap:24px;padding:14px 26px;border-top:1px solid var(--color-neutral-300);align-items:start}
-.irow{display:grid;grid-template-columns:78px minmax(0,1.5fr) 130px 96px 156px;gap:18px;padding:13px 22px;border-top:1px solid var(--color-neutral-300);align-items:baseline}
+.irow{display:grid;grid-template-columns:78px minmax(0,1.5fr) 150px 140px;gap:18px;padding:13px 22px;border-top:1px solid var(--color-neutral-300);align-items:baseline}
 .sends{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--color-neutral-400)}
 .sends > div{padding:22px 24px;border-right:1px solid var(--color-neutral-400)}
 .sends > div:last-child{border-right:none}
@@ -62,7 +63,12 @@ a:hover{color:var(--color-accent-900)}
 @media (max-width:1280px){.navrow > a.secanchor{display:none}}
 @media (max-width:900px){.duo{grid-template-columns:minmax(0,1fr) !important}.duo > div{border-right:none !important}}
 </style>
-</helmet>
+<style>nav,footer{background:#0A1433!important} nav img[src*="chainpass"],footer img[src*="chainpass"]{filter:brightness(0) invert(1)} .navrow a{color:#fff!important}.btn-primary{border-radius:8px!important}.sec{max-width:1280px} body{font-family:"IBM Plex Sans",system-ui,sans-serif}</style><style id="api-owner-typography-20261016">
+body, x-dc, p, li, td, div, span, a, label, input, textarea, select, button { font-weight:500 !important; }
+.k, .mono, .chip, .subhead, .btn, button, input, label, nav a, .cp-new-header a { font-weight:600 !important; }
+.h1, .h2, .h3, h1, h2, h3, h4, h5, h6, strong, b { font-weight:700 !important; }
+input::placeholder { font-weight:600; }
+</style></helmet>
 
 <template id="__bundler_thumbnail" data-bg-color="#3e6bf5">
   <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
@@ -79,28 +85,22 @@ a:hover{color:var(--color-accent-900)}
 
 <div>
 
-  <div style="border-bottom:1px solid var(--color-neutral-400);background:var(--color-bg);position:sticky;top:0;z-index:20">
-    <div class="sec" style="display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px">
-      <a href="index.html" style="display:block"><img src="assets/chainpass-logo.png" alt="ChainPass" style="height:30px;width:117px;object-fit:contain;display:block"></a>
-      <div class="navrow" style="display:flex;gap:20px;align-items:center;justify-content:flex-end">
-        <a class="btn btn-secondary" href="index.html" style="margin-left:8px;background:var(--color-accent-100)">Home</a>
-        <a class="btn btn-secondary" href="features.html" style="background:var(--color-accent-100)">Features</a>
-        <a class="btn btn-secondary" href="api.html" style="background:var(--color-accent-100)">API</a>
-        <a class="btn btn-secondary" href="faq.html" style="background:var(--color-accent-100)">FAQ</a>
-        <span style="display:flex;align-items:center;gap:12px;margin-left:10px;padding-left:20px;border-left:1px solid var(--color-neutral-400)">
-          <span class="k" style="color:var(--color-neutral-700)">Get Your V.A.I.</span>
-          <a class="btn btn-primary" href="get-vai-platforms.html">For Platforms</a>
-          <a class="btn btn-primary" href="get-your-vai.html">For Individuals</a>
-        </span>
-      </div>
-    </div>
-  </div>
+  <header class="cp-new-header">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="assets/chainpass-logo.png" alt="ChainPass" width="190" height="47" style="display: block; width: 190px; height: auto; filter: brightness(0) invert(1)">
+</div>
+<nav aria-label="Main" style="display:flex;align-items:center;justify-content:flex-end;gap:20px;flex-wrap:wrap"><a href="index.html" style="color:#E4E9F7;font-size:15px;font-weight:500">Home</a><a href="api.html" style="color:#E4E9F7;font-size:15px;font-weight:500">API</a><a href="faq.html" style="color:#E4E9F7;font-size:15px;font-weight:500">FAQ</a><a href="index.html#signup" style="display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:999px;background:#3451E6;color:#fff;font-size:14px;font-weight:600;white-space:nowrap">Platform sign-up</a><a href="coming-soon/get-your-vai.html" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border:1px solid #8FA8FF;border-radius:999px;background:#17254D;color:#fff;font-size:14px;font-weight:600;white-space:nowrap">Get your V.A.I.</a></nav>
+<div style="display: flex; align-items: center; gap: 20px">
+
+
+</div>
+</header>
 
   <div id="overview" style="border-bottom:1px solid var(--color-neutral-400);background:var(--color-accent-900);color:var(--color-bg)">
-    <div class="sec" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(430px,1fr));gap:56px;padding-top:84px;padding-bottom:80px">
+    <div class="sec" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(430px,100%),1fr));gap:56px;padding-top:84px;padding-bottom:80px">
       <div style="display:flex;flex-direction:column;gap:24px">
         <div class="k" style="color:var(--color-accent-200)">The ChainPass API</div>
-        <h1 class="h1">Serious Identity Infrastructure. Simple Platform Integration.</h1>
+        <h1 class="h1">API documentation for your platform.</h1>
         <p class="lead" style="color:var(--color-accent-100)">ChainPass gives platforms verified access, user confirmation, agreements, custom requirements, and credential management through one API&mdash;or through our client dashboard.</p>
         <p class="lead" style="color:var(--color-accent-100)">Your platform receives the answers it needs. It never receives the identity data behind them.</p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:4px">
@@ -110,11 +110,12 @@ a:hover{color:var(--color-accent-900)}
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:22px;justify-content:center">
-        <div style="font-family:var(--font-heading);font-weight:600;font-size:clamp(30px,3.2vw,46px);line-height:1.04">One Documented Public Interface.</div>
-        <p class="lead" style="color:var(--color-accent-100)">The public API is being built alongside the client dashboard. Every endpoint below is labelled Built, Activation Required, or Planned so platform teams can see what is ready and what comes next.</p>
+        <div style="font-family:var(--font-heading);font-weight:600;font-size:clamp(30px,3.2vw,46px);line-height:1.04">Public API scope and availability.</div>
+        <p class="lead" style="color:var(--color-accent-100)">The current API source supports the client dashboard and platform integrations.</p>
         <div class="bl" style="padding:18px 22px;background:transparent;border-color:var(--color-accent-700)">
-          <div class="mono" style="color:var(--color-bg);line-height:1.7">A platform can confirm that a user is real, verified, compliant, and present. It never receives a name, identity document, verified photograph, biometric record, or match percentage.</div>
+          <div class="mono" style="color:var(--color-bg);line-height:1.7">Routine verification returns the platform-configured result without legal names, government documents or biometric records. The existing manual-verification flow can serve the verified photograph after the required consent; it is not a general photograph endpoint.</div>
         </div>
+        <div class="cp-note" style="padding:18px 22px;border:1px solid var(--color-accent-400)">The public API gateway is deployed at https://verify.chainpass.io/functions/v1/public-api. Append the /v1 paths below to that base. The public health probe reports declared facial-system status. Platform operations remain blocked by missing governed schema and document approvals. Existing native functions remain separately hosted. Source tests do not establish live provider acceptance.</div>
       </div>
     </div>
   </div>
@@ -122,12 +123,12 @@ a:hover{color:var(--color-accent-900)}
   <div class="sec" style="padding-top:80px;padding-bottom:84px">
     <div style="max-width:56ch;margin-bottom:34px">
       <div class="k" style="margin-bottom:13px">What one API does</div>
-      <h2 class="h2">One API. Four Core Capabilities.</h2>
+      <h2 class="h2">Verify, authorize, administer and prove.</h2>
     </div>
     <div class="quad4">
       <div style="display:flex;flex-direction:column;gap:12px">
         <div class="mono" style="color:var(--color-accent-700)">01 &mdash; VERIFY</div>
-        <p class="p">Confirm that a <strong>V.A.I.</strong> is active, compliant, and attached to the person presenting it.</p>
+        <p class="p">Confirm that a <strong>V.A.I.</strong> is active, compliant, and attached to the user presenting it.</p>
       </div>
       <div style="display:flex;flex-direction:column;gap:12px">
         <div class="mono" style="color:var(--color-accent-700)">02 &mdash; AUTHORIZE</div>
@@ -143,7 +144,7 @@ a:hover{color:var(--color-accent-900)}
       </div>
     </div>
     <div style="border:1px solid var(--color-neutral-400);border-top:none;background:var(--color-accent-100);padding:26px 28px">
-      <div style="font-family:var(--font-heading);font-size:clamp(20px,2vw,26px);line-height:1.3;color:var(--color-accent-900);max-width:80ch">The platform receives a decision&mdash;not a name, identity document, photograph, match score, or biometric record.</div>
+      <div style="font-family:var(--font-heading);font-size:clamp(20px,2vw,26px);line-height:1.3;color:var(--color-accent-900);max-width:80ch">The platform receives its configured verification result. Legal names, government documents and biometric templates remain outside the platform response.</div>
     </div>
   </div>
 
@@ -151,16 +152,16 @@ a:hover{color:var(--color-accent-900)}
     <div class="sec" style="padding-top:80px;padding-bottom:84px">
       <div style="max-width:60ch;margin-bottom:34px;display:flex;flex-direction:column;gap:16px">
         <div class="k" style="color:var(--color-accent-200)">The privacy boundary</div>
-        <h2 class="h2" style="color:var(--color-bg)">What the API Never Returns</h2>
-        <p class="lead" style="color:var(--color-accent-100)">Your platform receives verified answers without taking custody of the identity behind them.</p>
+        <h2 class="h2" style="color:var(--color-bg)">Data returned to your platform.</h2>
+        <p class="lead" style="color:var(--color-accent-100)">Routine responses follow your platform’s configured result format. VAIRIFY receives pass/fail and colour, never a percentage. The separately consented manual flow may serve a verified photograph for comparison; it is not a general photograph retrieval API.</p>
       </div>
       <div class="grid8">
         <div><div class="mono" style="color:var(--color-accent-300)">01 &mdash; Legal name</div></div>
         <div><div class="mono" style="color:var(--color-accent-300)">02 &mdash; Government ID</div></div>
         <div><div class="mono" style="color:var(--color-accent-300)">03 &mdash; Identity document</div></div>
-        <div><div class="mono" style="color:var(--color-accent-300)">04 &mdash; Verified photograph</div></div>
+        <div><div class="mono" style="color:var(--color-accent-300)">04 &mdash; Unconsented verified photograph</div></div>
         <div><div class="mono" style="color:var(--color-accent-300)">05 &mdash; Biometric template</div></div>
-        <div><div class="mono" style="color:var(--color-accent-300)">06 &mdash; Facial-match percentage</div></div>
+        <div><div class="mono" style="color:var(--color-accent-300)">06 &mdash; Unconfigured result fields</div></div>
         <div><div class="mono" style="color:var(--color-accent-300)">07 &mdash; Activity from another platform</div></div>
         <div><div class="mono" style="color:var(--color-accent-300)">08 &mdash; A session key after handoff</div></div>
       </div>
@@ -168,263 +169,58 @@ a:hover{color:var(--color-accent-900)}
     </div>
   </div>
 
-  <div id="capabilities" class="sec" style="padding-top:80px;padding-bottom:84px">
-    <div style="max-width:62ch;margin-bottom:34px;display:flex;flex-direction:column;gap:16px">
-      <div class="k">Capabilities</div>
-      <h2 class="h2">Start With the Answer. Open the Technology When You Need It.</h2>
-      <p class="lead">Each section begins in plain language. Open any capability to view its privacy boundary, endpoints, availability, and technical behavior.</p>
-    </div>
-
-    <div class="sends" style="margin-bottom:28px;background:var(--color-neutral-100)">
-      <div style="display:flex;flex-direction:column;gap:9px"><span class="k" style="color:var(--color-accent-700)">Built</span><span class="p">The handler exists in the current ChainPass build.</span></div>
-      <div style="display:flex;flex-direction:column;gap:9px"><span class="k" style="color:var(--color-accent-700)">Activation required</span><span class="p">The handler is built; a production service or public route still must be connected.</span></div>
-      <div style="display:flex;flex-direction:column;gap:9px"><span class="k">Planned</span><span class="p">Approved for the public API and documented ahead of release.</span></div>
-    </div>
-
-    <div class="bl" style="background:var(--color-bg)">
-      <button class="acchead" onClick="{{ t1 }}">
-        <span class="mono" style="color:var(--color-accent-700)">01</span>
-        <span style="display:flex;flex-direction:column;gap:7px;min-width:0">
-          <span class="h3">Access and Entry</span>
-          <span class="p" style="color:var(--color-neutral-700)">Determine what happens when a <strong>V.A.I.</strong> arrives at your platform.</span>
-        </span>
-        <span class="mono account" style="color:var(--color-neutral-600)">2 endpoints</span>
-        <span style="font-family:var(--font-heading);font-size:24px;line-height:1;color:var(--color-accent);text-align:right">{{ i1 }}</span>
-      </button>
-      <div style="display:{{ o1 }}">
-        <div style="padding:30px 26px;display:flex;flex-direction:column;gap:16px">
-          <h3 class="h3">One Call at the Door</h3>
-          <p class="lead" style="max-width:76ch">When a user arrives, the platform submits its API key and the user&rsquo;s <strong>V.A.I.</strong> ChainPass returns the action required: grant access, complete enrollment, confirm first-visit terms, or reject the credential.</p>
-        </div>
-        <div style="padding:0 26px 28px">
-          <div class="sends">
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform sends</span><span class="p">Its API key and the user&rsquo;s <strong>V.A.I.</strong></span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform receives</span><span class="p">A clear instruction for what happens next.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform never receives</span><span class="p">The user&rsquo;s name, identity document, photograph, or verification score.</span></div>
-          </div>
-        </div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Technical endpoints</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/gate</span><span class="k" style="color:var(--color-accent-700)">Activation required</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/gate/sign</span><span class="k" style="color:var(--color-accent-700)">Activation required</span></div>
-        <button class="subhead" onClick="{{ td1 }}"><span>Response details</span><span style="font-family:var(--font-heading);font-size:16px">{{ id1 }}</span></button>
-        <div style="display:{{ od1 }}">
-          <div class="prow"><span class="mono">POST /v1/gate</span><span class="p" style="font-size:15px">Platform key plus a <strong>V.A.I.</strong> Returns granted, no_match, enroll_required with a signed enrollment token, or terms_required.</span></div>
-          <div class="prow"><span class="mono">POST /v1/gate/sign</span><span class="p" style="font-size:15px">The first-visit terms signing. The platform displays its terms, the camera opens, the face is matched against the verified photo on file, an agreement row and a proof row are written, the visit is recorded, entry is granted.</span></div>
-          <div class="prow"><span class="mono">Every call</span><span class="p" style="font-size:15px">Writes a verification ledger row. Eligible billable results consume platform capacity. The platform never receives a name, identity document, verified photograph, biometric record, or match percentage.</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="bl" style="background:var(--color-bg);border-top:none">
-      <button class="acchead" onClick="{{ t2 }}">
-        <span class="mono" style="color:var(--color-accent-700)">02</span>
-        <span style="display:flex;flex-direction:column;gap:7px;min-width:0">
-          <span class="h3">User Verification</span>
-          <span class="p" style="color:var(--color-neutral-700)">Confirm that the person presenting a <strong>V.A.I.</strong> matches its verified record.</span>
-        </span>
-        <span class="mono account" style="color:var(--color-neutral-600)">2 endpoints</span>
-        <span style="font-family:var(--font-heading);font-size:24px;line-height:1;color:var(--color-accent);text-align:right">{{ i2 }}</span>
-      </button>
-      <div style="display:{{ o2 }}">
-        <div style="padding:30px 26px;display:flex;flex-direction:column;gap:16px">
-          <h3 class="h3">A Decision Without the Identity Data</h3>
-          <p class="lead" style="max-width:76ch">The platform sends a <strong>V.A.I.</strong> number with a live image. Once facial comparison is activated, ChainPass compares it with the verified photo on file and returns a clear decision without releasing the photo or score.</p>
-        </div>
-        <div style="padding:0 26px 28px">
-          <div class="sends">
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform sends</span><span class="p">A <strong>V.A.I.</strong> number and a live image.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform receives</span><span class="p">A clear verification result.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform never receives</span><span class="p">The verified photograph, biometric calculation, or match percentage.</span></div>
-          </div>
-        </div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Technical endpoints</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/verify</span><span class="k" style="color:var(--color-accent-700)">Activation required</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/photo-match</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <button class="subhead" onClick="{{ td2 }}"><span>Verification responses</span><span style="font-family:var(--font-heading);font-size:16px">{{ id2 }}</span></button>
-        <div style="display:{{ od2 }}">
-          <div style="padding:22px 26px 4px"><p class="p" style="max-width:76ch">ChainPass returns a decision, not a score. The platform never has to interpret a facial-recognition percentage.</p></div>
-          <div class="prow"><span style="font-family:var(--font-heading);font-size:17px;font-weight:600">Green</span><span class="p" style="font-size:15px">Pass.</span></div>
-          <div class="prow"><span style="font-family:var(--font-heading);font-size:17px;font-weight:600">Yellow</span><span class="p" style="font-size:15px">Below green. Close, not confident.</span></div>
-          <div class="prow"><span style="font-family:var(--font-heading);font-size:17px;font-weight:600">Red</span><span class="p" style="font-size:15px">Not this person. Red is what triggers the manual path.</span></div>
-          <div class="prow"><span class="mono">Thresholds</span><span class="p" style="font-size:15px">Global, set in ChainPass administration, and adjustable without a deployment. The arithmetic never leaves ChainPass.</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="bl" style="background:var(--color-bg);border-top:none">
-      <button class="acchead" onClick="{{ t3 }}">
-        <span class="mono" style="color:var(--color-accent-700)">03</span>
-        <span style="display:flex;flex-direction:column;gap:7px;min-width:0">
-          <span class="h3">Agreements and Proof</span>
-          <span class="p" style="color:var(--color-neutral-700)">Create verified agreements with permanent, version-specific proof.</span>
-        </span>
-        <span class="mono account" style="color:var(--color-neutral-600)">5 endpoints</span>
-        <span style="font-family:var(--font-heading);font-size:24px;line-height:1;color:var(--color-accent);text-align:right">{{ i3 }}</span>
-      </button>
-      <div style="display:{{ o3 }}">
-        <div style="padding:30px 26px;display:flex;flex-direction:column;gap:16px">
-          <h3 class="h3">Verified Agreements That Cannot Be Rewritten</h3>
-          <p class="lead" style="max-width:76ch">The planned public agreement API will let platforms and <strong>V.A.I.</strong> users enter agreements, declarations, transactions, and authorizations confirmed through a facial scan.</p>
-          <p class="lead" style="max-width:76ch">ChainPass preserves the exact document version and its verification record. Once confirmed, neither the platform nor ChainPass can alter what was agreed.</p>
-        </div>
-        <div style="padding:0 26px 28px">
-          <div class="sends">
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform sends</span><span class="p">The agreement, participating <strong>V.A.I.</strong> numbers, and the required confirmation request.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform receives</span><span class="p">Lasting proof tied to the exact agreement version.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform never receives</span><span class="p">The user&rsquo;s identity or biometric data.</span></div>
-          </div>
-        </div>
-        <div style="padding:0 26px 28px"><p class="p" style="max-width:80ch">The signature agreement does not require a user to approve any action. It establishes how actions they choose to confirm are authenticated and recorded.</p></div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Technical endpoints</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/agreements</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/agreements/{id}/verify</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/agreements/{id}/proof</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/agreements/{id}/versions</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/agreements/documents</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <button class="subhead" onClick="{{ td3 }}"><span>Immutability and versioning</span><span style="font-family:var(--font-heading);font-size:16px">{{ id3 }}</span></button>
-        <div style="display:{{ od3 }}">
-          <div class="prow"><span class="mono">01</span><span class="p" style="font-size:15px">A published version is never edited or overwritten.</span></div>
-          <div class="prow"><span class="mono">02</span><span class="p" style="font-size:15px">Every participating <strong>V.A.I.</strong> is attached to the exact version it reviewed.</span></div>
-          <div class="prow"><span class="mono">03</span><span class="p" style="font-size:15px">Publishing a new version cannot change a previous agreement.</span></div>
-          <div class="prow"><span class="mono">04</span><span class="p" style="font-size:15px">Open agreements expire according to their defined time limit.</span></div>
-          <div class="prow"><span class="mono">05</span><span class="p" style="font-size:15px">No platform user or ChainPass administrator can alter a confirmed version.</span></div>
-        </div>
-        <div style="border-top:1px solid var(--color-neutral-400);background:var(--color-accent-100);padding:22px 26px">
-          <div style="font-family:var(--font-heading);font-size:19px;line-height:1.35;color:var(--color-accent-900);max-width:80ch">Proof has value only when the underlying document cannot be rewritten. ChainPass preserves both.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="bl" style="background:var(--color-bg);border-top:none">
-      <button class="acchead" onClick="{{ t4 }}">
-        <span class="mono" style="color:var(--color-accent-700)">04</span>
-        <span style="display:flex;flex-direction:column;gap:7px;min-width:0">
-          <span class="h3">Platform Requirements</span>
-          <span class="p" style="color:var(--color-neutral-700)">Set your requirements. ChainPass administers what each user is missing.</span>
-        </span>
-        <span class="mono account" style="color:var(--color-neutral-600)">5 endpoints</span>
-        <span style="font-family:var(--font-heading);font-size:24px;line-height:1;color:var(--color-accent);text-align:right">{{ i4 }}</span>
-      </button>
-      <div style="display:{{ o4 }}">
-        <div style="padding:30px 26px;display:flex;flex-direction:column;gap:16px">
-          <h3 class="h3">Your Rules. Administered by ChainPass.</h3>
-          <p class="lead" style="max-width:76ch">The launch V.A.I. supports the platform requirements ChainPass agrees to administer. These may include declarations, background screening, platform terms, age-verification releases, or custom agreements.</p>
-          <p class="lead" style="max-width:76ch">When a verified user arrives without one of your requirements, ChainPass routes the user to complete it before the handoff&mdash;at no cost to the user or platform.</p>
-          <p class="lead" style="max-width:76ch">If the capability does not already exist, ChainPass will build it for your platform at no cost.</p>
-        </div>
-        <div style="padding:0 26px 28px">
-          <div class="sends">
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform sends</span><span class="p">Its selected requirements and configuration.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform receives</span><span class="p">Confirmation that the user satisfies its requirements.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform never receives</span><span class="p">Details about requirements completed for another platform.</span></div>
-          </div>
-        </div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Technical endpoints</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/requirements</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">PUT</span><span class="mono">/v1/requirements</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/requirements/check</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/services</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">PUT</span><span class="mono">/v1/services</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div style="border-top:1px solid var(--color-neutral-400);background:var(--color-accent-100);padding:22px 26px">
-          <div style="font-family:var(--font-heading);font-size:19px;line-height:1.35;color:var(--color-accent-900);max-width:80ch">Your platform sets the requirement. ChainPass administers it.</div>
-        </div>
-        <div style="padding:22px 26px"><p class="p" style="max-width:80ch">Requirements are configurable, allowing platforms to update onboarding without rebuilding their integration.</p></div>
-        <button class="subhead" onClick="{{ td4 }}"><span>Elected services</span><span style="font-family:var(--font-heading);font-size:16px">{{ id4 }}</span></button>
-        <div style="display:{{ od4 }}">
-          <div class="prow"><span class="mono">Catalogue</span><span class="p" style="font-size:15px">Every external service is an adapter behind one interface. Platforms elect services at onboarding through <span class="mono">GET /v1/services</span> and <span class="mono">PUT /v1/services</span>, and the adapter normalizes every engine&rsquo;s output into a single documented shape.</span></div>
-          <div class="prow"><span class="mono">Background screening</span><span class="p" style="font-size:15px">The real identity goes to the supplier outside ChainPass. What comes back is binary: clear, or something on file. No detail, no record, no score. The check runs while the session is open, before the <strong>V.A.I.</strong> is minted.</span></div>
-          <div class="prow"><span class="mono">Something on file</span><span class="p" style="font-size:15px">Returned as a color: <span class="mono">#FBBF24</span>. No badge, no label, no words.</span></div>
-          <div class="prow"><span class="mono">Law-enforcement declared</span><span class="p" style="font-size:15px">Returned as a color: <span class="mono">#F94E00</span>. The user&rsquo;s own statement, signed under penalty of perjury. Nothing verifies it, and nobody is excluded.</span></div>
-          <div class="prow"><span class="mono">What is never claimed</span><span class="p" style="font-size:15px">ChainPass never claims a check that did not run, and does not judge conduct. The platform decides what a result means.</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="bl" style="background:var(--color-bg);border-top:none">
-      <button class="acchead" onClick="{{ t5 }}">
-        <span class="mono" style="color:var(--color-accent-700)">05</span>
-        <span style="display:flex;flex-direction:column;gap:7px;min-width:0">
-          <span class="h3">Credential Management</span>
-          <span class="p" style="color:var(--color-neutral-700)">Confirm credential status without exposing private account information.</span>
-        </span>
-        <span class="mono account" style="color:var(--color-neutral-600)">3 endpoints</span>
-        <span style="font-family:var(--font-heading);font-size:24px;line-height:1;color:var(--color-accent);text-align:right">{{ i5 }}</span>
-      </button>
-      <div style="display:{{ o5 }}">
-        <div style="padding:30px 26px;display:flex;flex-direction:column;gap:16px">
-          <h3 class="h3">One Credential. Clear Answers.</h3>
-          <p class="lead" style="max-width:76ch">Platforms can confirm whether a <strong>V.A.I.</strong> is active and whether it meets the required service level. ChainPass returns only the answer needed for the platform&rsquo;s decision&mdash;never the private reason behind a credential&rsquo;s status.</p>
-        </div>
-        <div style="padding:0 26px 28px">
-          <div class="sends">
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform sends</span><span class="p">Its API key and the <strong>V.A.I.</strong> number.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform receives</span><span class="p">Active or Not Active, plus the credential level when required.</span></div>
-            <div style="display:flex;flex-direction:column;gap:9px"><span class="k">The platform never receives</span><span class="p">Private account history or the reason for inactivity.</span></div>
-          </div>
-        </div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Technical endpoints</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/credentials/{vai}</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/credentials/{vai}/level</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/deferral</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <button class="subhead" onClick="{{ td5 }}"><span>Renewal and deferral</span><span style="font-family:var(--font-heading);font-size:16px">{{ id5 }}</span></button>
-        <div style="display:{{ od5 }}">
-          <div class="prow"><span class="mono">Why Not Active</span><span class="p" style="font-size:15px">One answer covers a lapsed deferral, an expiry, a suspension, and a ban. A credential status is a fact about the credential; the platform is told nothing about the user.</span></div>
-          <div class="prow"><span class="mono">Credential level</span><span class="p" style="font-size:15px">What the user holds. Entry is one comparison against the platform&rsquo;s required level.</span></div>
-          <div class="prow"><span class="mono">Deferral</span><span class="p" style="font-size:15px">Offered per the platform&rsquo;s agreement. Once, ever, per user &mdash; not per platform, not per year. Deferral is a state on the credential, visible to both parties.</span></div>
-          <div class="prow"><span class="mono">Renewal</span><span class="p" style="font-size:15px">Good for one calendar year. Renewed in-house against the verified photo on file where the document and the provider retention window are both still live; a fresh provider run otherwise. Both paths accrue to the originator.</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="bl" style="background:var(--color-bg);border-top:none">
-      <button class="acchead" onClick="{{ t6 }}">
-        <span class="mono" style="color:var(--color-accent-700)">06</span>
-        <span style="display:flex;flex-direction:column;gap:7px;min-width:0">
-          <span class="h3">Platform Operations</span>
-          <span class="p" style="color:var(--color-neutral-700)">Access your own traffic, usage, agreements, configuration, and system health.</span>
-        </span>
-        <span class="mono account" style="color:var(--color-neutral-600)">9 endpoints</span>
-        <span style="font-family:var(--font-heading);font-size:24px;line-height:1;color:var(--color-accent);text-align:right">{{ i6 }}</span>
-      </button>
-      <div style="display:{{ o6 }}">
-        <div style="padding:30px 26px;display:flex;flex-direction:column;gap:16px">
-          <h3 class="h3">Everything Your Platform Needs to Operate</h3>
-          <p class="lead" style="max-width:76ch">The planned operations API will give each platform access to its own traffic, usage, agreements, proofs, requirements, configuration, commissions, and system health.</p>
-          <p class="lead" style="max-width:76ch">Operations endpoints are designed to be scoped to the platform&rsquo;s API key so a platform can see only its own activity.</p>
-        </div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Traffic and usage</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/traffic</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/blocks</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Agreements and proofs</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/agreements</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/proofs</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Requirements and configuration</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/config</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Commissions</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/commissions</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/commissions/{id}</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">API-key management</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">POST</span><span class="mono">/v1/keys</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-        <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">System health</div>
-        <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/v1/health</span><span class="k" style="color:var(--color-accent-700)">Built</span></div>
-        <button class="subhead" onClick="{{ td6 }}"><span>Commission ledger</span><span style="font-family:var(--font-heading);font-size:16px">{{ id6 }}</span></button>
-        <div style="display:{{ od6 }}">
-          <div class="prow"><span class="mono">Origination</span><span class="p" style="font-size:15px">The platform whose API key was on the enrollment call. It is written at issue by a database trigger, never by application code, and it never changes.</span></div>
-          <div class="prow"><span class="mono">The three rails</span><span class="p" style="font-size:15px">The user pays for the credential. The platform pays for verifications on its own gate. ChainPass pays the originating platform.</span></div>
-          <div class="prow"><span class="mono">What origination is not</span><span class="p" style="font-size:15px">A first visit is not origination. Direct signups at chainpass.io have no originator.</span></div>
-          <div class="prow"><span class="mono">Payouts</span><span class="p" style="font-size:15px">Payouts do not run through ChainPass. It holds only a recipient reference &mdash; ChainPass never joins a <strong>V.A.I.</strong> to a legal identity.</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
+  <div id="capabilities" class="sec" style="padding-top:80px;padding-bottom:84px"><div class="k">Capabilities</div><h2 class="h2">Review endpoints by capability.</h2><p class="lead" style="margin:22px 0">Current routes are grouped below. All listed central handlers are packaged in the API gateway. Required schema, document approvals and genuine acceptance remain separate deployment blockers.</p>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Access</div><h3 class="h3" style="margin:12px 0">Request an access decision for your user.</h3><p class="p" style="margin-bottom:20px">Platforms submit the V.A.I. and current live capture. Existing credential, platform, requirement, terms and production-face guards remain in force.</p>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/gate</span></div>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/gate/sign</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Verification</div><h3 class="h3" style="margin:12px 0">Compare your user’s live image with the verified photo.</h3><p class="p" style="margin-bottom:20px">Live capture only. The retired photo-match route is not a separate comparison service.</p>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/verify</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Agreements</div><h3 class="h3" style="margin:12px 0">Create agreements and retrieve verification records.</h3><p class="p" style="margin-bottom:20px">POST /v1/registry administers exact immutable documents and agreements through register, fetch, live, retire, open, display, search, status, declaration and signed_document actions. User answers and signing remain controlled by ChainPass; the platform record action is refused.</p>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/registry</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Requirements</div><h3 class="h3" style="margin:12px 0">Configure and check your platform’s requirements.</h3><p class="p" style="margin-bottom:20px">Read configuration first, then submit the expected snapshot with a replacement selection. Writes are atomic, platform scoped and audited. Missing approved documents, inactive services and conflicting geographic policies are refused.</p>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/requirements</span></div>
+<div class="eprow"><span class="mono">PUT</span><span class="mono">/v1/requirements</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/requirements/check</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/services</span></div>
+<div class="eprow"><span class="mono">PUT</span><span class="mono">/v1/services</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Credentials</div><h3 class="h3" style="margin:12px 0">Retrieve V.A.I. credential status.</h3><p class="p" style="margin-bottom:20px">Credential lookup preserves the private inactive-reason boundary and the governed courtesy-origin exception. Courtesy choice records intent only; activation remains in the enrollment flow. The level endpoint remains reserved.</p>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/credential/status</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/credentials/{vai}</span></div>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/enrol/courtesy</span></div>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/deferral</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Operations</div><h3 class="h3" style="margin:12px 0">Retrieve your platform’s activity and manage its configuration.</h3><p class="p" style="margin-bottom:20px">Read only your own traffic, capacity, commissions and allowlisted settings. Key changes retain dashboard/master authority. Health reports declared facial subsystem state with live_probe:false.</p>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/traffic</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/blocks</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/config</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/commission</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/commissions</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/commissions/{id}</span></div>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/keys</span></div>
+<div class="eprow"><span class="mono">GET</span><span class="mono">/v1/health</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Platform Setup</div><h3 class="h3" style="margin:12px 0">Enrollment requests and server-to-server handoff.</h3><p class="p" style="margin-bottom:20px">A signed single-use enrollment token opens the governed session. Completing the enrollment flow and its platform requirements still controls handoff.</p>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/enrol</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><div class="k">Recovery</div><h3 class="h3" style="margin:12px 0">Recovery and verification fallback.</h3><p class="p" style="margin-bottom:20px">Recovery actions retain their platform or member capability authority. Manual verification requires the existing consent flow. Re-baseline requests currently open trial sessions; live provider retakes remain separate.</p>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/recovery</span></div>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/manual-verification</span></div>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/individual-recovery</span></div>
+<div class="eprow"><span class="mono">POST</span><span class="mono">/v1/rebaseline-request</span></div>
+</div>
+<div class="bl" style="margin-top:22px;padding:24px"><h3 class="h3">Retired and reserved routes</h3><p class="p" style="margin:16px 0">/v1/photo-match is retired; use live verification. The historical /v1/agreements routes and /v1/proofs are replaced by the scoped registry. The /v1/credentials/{vai}/level route is reserved. These routes are excluded from the active index.</p></div></div>
 
   <div id="enrollment" style="border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">
     <div class="sec" style="padding-top:80px;padding-bottom:84px">
       <div style="max-width:74ch;margin-bottom:34px;display:flex;flex-direction:column;gap:16px">
         <div class="k">Secure system flow</div>
-        <h2 class="h2">Enrollment In. Verified Handoff Out.</h2>
+        <h2 class="h2">Enrollment requests and server-to-server handoff.</h2>
         <p class="lead">The platform opens a secure ChainPass enrollment session. ChainPass administers verification, agreements, and platform requirements, then completes a server-to-server handoff.</p>
-        <p class="lead">The current handoff contains the <strong>V.A.I.</strong>, the one-time session key, completion status, and the affirmed terms reference. It never contains the user&rsquo;s legal name, government ID, or verified photograph.</p>
+        <p class="lead">The designed handoff contains the <strong>V.A.I.</strong>, the one-time session key, completion status, and the affirmed terms reference. It never contains the user&rsquo;s legal name, government ID, or verified photograph.</p>
         <p class="lead">After the handoff succeeds, ChainPass deletes its copy of the session key. It cannot be retrieved through an endpoint or resent later.</p>
       </div>
       <div class="flow4" style="background:var(--color-bg)">
@@ -439,7 +235,7 @@ a:hover{color:var(--color-accent-900)}
         <button class="acchead" onClick="{{ tv }}" style="border-bottom:none">
           <span class="mono" style="color:var(--color-accent-700)">&mdash;</span>
           <span style="display:flex;flex-direction:column;gap:7px;min-width:0">
-            <span class="h3">Optional Session-Key Protection</span>
+            <span class="h3">Session-key storage through the optional vault module.</span>
             <span class="p" style="color:var(--color-neutral-700)">A separately deployed encrypted store designed to protect platform-held session keys.</span>
           </span>
           <span class="mono account" style="color:var(--color-neutral-600)">2 endpoints</span>
@@ -451,8 +247,8 @@ a:hover{color:var(--color-accent-900)}
             <a class="btn btn-primary" href="mailto:platforms@chainpass.io" style="padding:14px 30px;font-size:15px;align-self:flex-start">View Vault Architecture</a>
           </div>
           <div class="k" style="padding:15px 26px;border-top:1px solid var(--color-neutral-400);background:var(--color-neutral-100)">Technical endpoints</div>
-          <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">PUT</span><span class="mono">/vault/{tag}</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
-          <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/vault/{tag}</span><span class="k" style="color:var(--color-neutral-600)">Planned</span></div>
+          <div class="eprow"><span class="mono" style="color:var(--color-neutral-700);font-weight:600">PUT</span><span class="mono">/vault/{tag}</span></div>
+          <div class="eprow"><span class="mono" style="color:var(--color-accent-700);font-weight:600">GET</span><span class="mono">/vault/{tag}</span></div>
           <div class="prow"><span class="mono">Blind tag</span><span class="p" style="font-size:15px">The tag is HMAC(platform_secret, <strong>V.A.I.</strong>). The secret lives in the platform&rsquo;s runtime, not in the vault store.</span></div>
           <div class="prow"><span class="mono">Recovery</span><span class="p" style="font-size:15px">A breach of the primary database yields <strong>V.A.I.</strong> numbers and no keys. The vault store alone is noise.</span></div>
         </div>
@@ -464,23 +260,13 @@ a:hover{color:var(--color-accent-900)}
     <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:28px">
       <div style="max-width:56ch;display:flex;flex-direction:column;gap:16px">
         <div class="k">Full index</div>
-        <h2 class="h2">Every Endpoint. One Searchable List.</h2>
-        <p class="lead">Search or filter the complete ChainPass API. Built endpoints have implemented handlers. Activation Required endpoints need a production dependency or public route. Planned endpoints are documented ahead of release.</p>
-      </div>
-      <div class="mono" style="color:var(--color-neutral-600);display:flex;flex-direction:column;gap:6px;text-align:right">
-        <span>API version v1</span>
-        <span>Last updated 8 September 2026</span>
+        <h2 class="h2">Complete endpoint reference.</h2>
+        <p class="lead">Search or filter the complete ChainPass API. Platform operations require the managed schema, approved documents, and live acceptance. The optional vault requires a separate receiving-platform installation.</p>
       </div>
     </div>
 
     <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:24px">
       <input class="input" type="text" placeholder="Search endpoints" value="{{ query }}" onInput="{{ onQuery }}" style="background:transparent;border:1px solid var(--color-neutral-400);padding:13px 15px;font-family:ui-monospace,monospace;font-size:14px;max-width:420px">
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <span class="k" style="margin-right:4px">Status</span>
-        <sc-for list="{{ statusChips }}" as="c" hint-placeholder-count="3">
-          <button class="chip" onClick="{{ c.pick }}" style="background:{{ c.bg }};color:{{ c.fg }};border-color:{{ c.bc }}">{{ c.label }}</button>
-        </sc-for>
-      </div>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
         <span class="k" style="margin-right:4px">Capability</span>
         <sc-for list="{{ capChips }}" as="c" hint-placeholder-count="9">
@@ -494,8 +280,7 @@ a:hover{color:var(--color-accent-900)}
         <span class="k">Method</span>
         <span class="k">Path</span>
         <span class="k">Capability</span>
-        <span class="k">Level</span>
-        <span class="k">Status</span>
+        <span class="k">Scope</span>
       </div>
       <sc-for list="{{ rows }}" as="r" hint-placeholder-count="24">
         <a class="irow" href="{{ r.href }}" style="color:var(--color-text)">
@@ -503,7 +288,6 @@ a:hover{color:var(--color-accent-900)}
           <span class="mono" style="word-break:break-word">{{ r.path }}</span>
           <span class="k" style="color:var(--color-accent-700)">{{ r.capability }}</span>
           <span class="k" style="color:var(--color-neutral-600)">{{ r.level }}</span>
-          <span class="k" style="color:{{ r.statusColor }}">{{ r.status }}</span>
         </a>
       </sc-for>
     </div>
@@ -512,11 +296,11 @@ a:hover{color:var(--color-accent-900)}
   <div style="border-top:1px solid var(--color-neutral-400);background:var(--color-accent-900);color:var(--color-bg)">
     <div class="sec" style="padding-top:84px;padding-bottom:96px;display:flex;flex-direction:column;gap:22px;max-width:1280px">
       <div class="k" style="color:var(--color-accent-200)">Build with ChainPass</div>
-      <h2 class="h2" style="color:var(--color-bg);max-width:24ch">Identity Infrastructure Without the Identity Liability.</h2>
-      <p class="lead" style="color:var(--color-accent-100);max-width:74ch">Use the ChainPass API or our client dashboard to add verified access, user confirmation, agreements, and custom platform requirements without taking custody of personal identity data. The endpoint status table shows which integrations are built and which are planned.</p>
+      <h2 class="h2" style="color:var(--color-bg);max-width:24ch">API integration and documentation access.</h2>
+      <p class="lead" style="color:var(--color-accent-100);max-width:74ch">Use the ChainPass API or our client dashboard to add verified access, user confirmation, agreements, and custom platform requirements without taking custody of users&rsquo; government ID.</p>
       <p class="lead" style="color:var(--color-accent-100);max-width:74ch">There are no integration or platform fees. The <strong>V.A.I.</strong> holder pays.</p>
       <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:8px">
-        <a class="btn btn-primary" href="mailto:platforms@chainpass.io" style="padding:15px 32px;font-size:15px;background:var(--color-bg) !important;color:var(--color-accent-900) !important;border-color:var(--color-bg) !important">Start Your Integration</a>
+        <a class="btn btn-primary" href="index.html#signup" style="padding:15px 32px;font-size:15px;background:var(--color-bg) !important;color:var(--color-accent-900) !important;border-color:var(--color-bg) !important">Start Your Integration</a>
         <a class="btn btn-secondary" href="#index" style="padding:15px 32px;font-size:15px;color:var(--color-bg);border-color:var(--color-accent-700)">Read the Documentation</a>
         <a class="btn btn-secondary" href="mailto:platforms@chainpass.io" style="padding:15px 32px;font-size:15px;color:var(--color-bg);border-color:var(--color-accent-700)">Talk to ChainPass</a>
       </div>
@@ -526,8 +310,9 @@ a:hover{color:var(--color-accent-900)}
   <div style="border-top:1px solid var(--color-accent-700);background:var(--color-accent-900);color:var(--color-bg)">
     <div style="max-width:1280px;margin:0 auto;padding:56px 40px 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:36px">
       <div style="display:flex;flex-direction:column;gap:12px">
-        <img src="assets/chainpass-logo.png" alt="ChainPass" style="height:26px;width:101px;object-fit:contain;display:block;filter:brightness(0) invert(1)">
-        <div class="mono" style="color:var(--color-accent-200);max-width:30ch">Verified person. No platform-held identity file.</div>
+        <img src="assets/chainpass-logo.png" alt="ChainPass" style="height:auto;width:190px;object-fit:contain;display:block;filter:brightness(0) invert(1)">
+        <div class="mono" style="color:var(--color-accent-200);max-width:30ch">Verified users. No platform-held identity file.</div>
+        
       </div>
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="k" style="color:var(--color-accent-200)">Product</div>
@@ -535,13 +320,13 @@ a:hover{color:var(--color-accent-900)}
         <a href="features.html" style="color:var(--color-bg);font-size:15px">Features</a>
         <a href="api.html" style="color:var(--color-bg);font-size:15px">API</a>
         <a href="faq.html" style="color:var(--color-bg);font-size:15px">FAQ</a>
-        <a href="get-your-vai.html" style="color:var(--color-bg);font-size:15px">Get a V.A.I.</a>
+        <a href="coming-soon/get-your-vai.html" style="color:var(--color-bg);font-size:15px">Get a V.A.I.</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="k" style="color:var(--color-accent-200)">Legal</div>
         <a href="mailto:support@chainpass.io?subject=ChainPass%20terms" style="color:var(--color-bg);font-size:15px">Request terms</a>
         <a href="mailto:support@chainpass.io?subject=ChainPass%20privacy%20policy" style="color:var(--color-bg);font-size:15px">Request privacy policy</a>
-        <a href="mailto:platforms@chainpass.io?subject=ChainPass%20security%20materials" style="color:var(--color-bg);font-size:15px">Request security materials</a>
+        <a href="index.html#security" style="color:var(--color-bg);font-size:15px">Security materials</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="k" style="color:var(--color-accent-200)">Contact</div>
@@ -561,38 +346,236 @@ a:hover{color:var(--color-accent-900)}
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440}}">
+// Fields: method, path, capability, scope, status, link. Scope says what the call is keyed on:
+// a V.A.I. number, or the platform's own API key. Statuses are source-reviewed 16 October 2026; deployment is a separate check.
 const ENDPOINTS = [
-  ["POST", "/v1/gate", "Access", "Access", "Activation required", "#capabilities"],
-  ["POST", "/v1/gate/sign", "Access", "Access", "Activation required", "#capabilities"],
-  ["POST", "/v1/verify", "Verification", "V.A.I.", "Activation required", "#capabilities"],
-  ["POST", "/v1/photo-match", "Verification", "V.A.I.", "Planned", "#capabilities"],
-  ["POST", "/v1/agreements", "Agreements", "V.A.I.", "Planned", "#capabilities"],
-  ["POST", "/v1/agreements/{id}/verify", "Agreements", "V.A.I.", "Planned", "#capabilities"],
-  ["GET", "/v1/agreements/{id}/proof", "Agreements", "V.A.I.", "Planned", "#capabilities"],
-  ["GET", "/v1/agreements/{id}/versions", "Agreements", "V.A.I.", "Planned", "#capabilities"],
-  ["POST", "/v1/agreements/documents", "Agreements", "V.A.I.", "Planned", "#capabilities"],
-  ["GET", "/v1/requirements", "Requirements", "Any level", "Planned", "#capabilities"],
-  ["PUT", "/v1/requirements", "Requirements", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/requirements/check", "Requirements", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/services", "Requirements", "Any level", "Planned", "#capabilities"],
-  ["PUT", "/v1/services", "Requirements", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/credentials/{vai}", "Credentials", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/credentials/{vai}/level", "Credentials", "Any level", "Planned", "#capabilities"],
-  ["POST", "/v1/deferral", "Credentials", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/traffic", "Operations", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/blocks", "Operations", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/agreements", "Operations", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/proofs", "Operations", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/config", "Operations", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/commissions", "Operations", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/commissions/{id}", "Operations", "Any level", "Planned", "#capabilities"],
-  ["POST", "/v1/keys", "Operations", "Any level", "Planned", "#capabilities"],
-  ["GET", "/v1/health", "Operations", "Any level", "Built", "#capabilities"],
-  ["PUT", "/vault/{tag}", "Vault", "Any level", "Planned", "#enrollment"],
-  ["GET", "/vault/{tag}", "Vault", "Any level", "Planned", "#enrollment"]
+  [
+    "POST",
+    "/v1/gate",
+    "Access",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/gate/sign",
+    "Access",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/verify",
+    "Verification",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/registry",
+    "Agreements",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/enrol",
+    "Platform Setup",
+    "Signed token",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/recovery",
+    "Recovery",
+    "Action authority",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/manual-verification",
+    "Recovery",
+    "Action authority",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/individual-recovery",
+    "Recovery",
+    "Action authority",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/rebaseline-request",
+    "Recovery",
+    "Action authority",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/requirements",
+    "Requirements",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "PUT",
+    "/v1/requirements",
+    "Requirements",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/requirements/check",
+    "Requirements",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/services",
+    "Requirements",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "PUT",
+    "/v1/services",
+    "Requirements",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/credential/status",
+    "Credentials",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/credentials/{vai}",
+    "Credentials",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/enrol/courtesy",
+    "Credentials",
+    "Enrolment session",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/deferral",
+    "Credentials",
+    "Enrolment session",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/traffic",
+    "Operations",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/blocks",
+    "Operations",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/config",
+    "Operations",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/commission",
+    "Operations",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/commissions",
+    "Operations",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/commissions/{id}",
+    "Operations",
+    "Platform key",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "POST",
+    "/v1/keys",
+    "Operations",
+    "Dashboard authority",
+    "Implemented — blocked",
+    "#capabilities"
+  ],
+  [
+    "GET",
+    "/v1/health",
+    "Operations",
+    "Public probe",
+    "Available",
+    "#capabilities"
+  ],
+  [
+    "PUT",
+    "/vault/{tag}",
+    "Vault",
+    "Platform-local token",
+    "Platform setup required",
+    "#enrollment"
+  ],
+  [
+    "GET",
+    "/vault/{tag}",
+    "Vault",
+    "Platform-local token",
+    "Platform setup required",
+    "#enrollment"
+  ]
 ];
 
-const CAPS = ["All", "Access", "Verification", "Agreements", "Requirements", "Credentials", "Operations", "Platform Setup", "Vault"];
+const CAPS = ["All", "Access", "Verification", "Agreements", "Requirements", "Credentials", "Operations", "Platform Setup", "Recovery", "Vault"];
 const METHOD_COLORS = { GET: "var(--color-accent-700)", POST: "var(--color-neutral-700)", PUT: "var(--color-neutral-700)", PATCH: "var(--color-neutral-700)", DELETE: "var(--color-neutral-700)" };
 
 class Component extends DCLogic {
@@ -601,7 +584,6 @@ class Component extends DCLogic {
     open: { 1: true, 2: false, 3: false, 4: false, 5: false, 6: false, v: false },
     sub: { 1: false, 2: false, 3: false, 4: false, 5: false, 6: false },
     query: "",
-    status: "All",
     cap: "All"
   };
 
@@ -641,8 +623,7 @@ class Component extends DCLogic {
     const q = this.state.query.trim().toLowerCase();
 
     const rows = ENDPOINTS
-      .filter(([method, path, capability, , status]) => {
-        if (this.state.status !== "All" && status !== this.state.status) return false;
+      .filter(([method, path, capability]) => {
         if (this.state.cap !== "All" && capability !== this.state.cap) return false;
         if (q && !(path.toLowerCase().includes(q) || method.toLowerCase().includes(q) || capability.toLowerCase().includes(q))) return false;
         return true;
@@ -656,9 +637,6 @@ class Component extends DCLogic {
     const vals = {
       views: [["overview", "Overview"], ["technical", "Technical"], ["index", "Full Index"]].map(([v, label]) => ({
         label, pick: () => this.setView(v), ...this.chipStyle(this.state.view === v)
-      })),
-      statusChips: ["All", "Built", "Activation required", "Planned"].map(label => ({
-        label, pick: () => this.setState({ status: label }), ...this.chipStyle(this.state.status === label)
       })),
       capChips: CAPS.map(label => ({
         label, pick: () => this.setState({ cap: label }), ...this.chipStyle(this.state.cap === label)

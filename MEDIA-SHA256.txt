@@ -1,0 +1,3 @@
+c670b5d82814ee6988fa5655c46e317368a444356f5454a1a924ba4a29ee2695  ./assets/website-videos-20261016-redesign/03-ChainPass-VAI-Creation-All-Centered-v2.mp4
+fe64a7564d542fd9c5db50d881b86c0c9fd7149fcacd21610314d434334084db  ./assets/website-videos-20261016-redesign/04-ChainPass-Case-Study-All-Centered.mp4
+6742463b588e7546f29d07cc5b0b99fa2c68469f5813e4bd91a818becf367ece  ./assets/website-videos-20261016-redesign/ChainPass-KYC-Narrated-Graphics-v3.mp4
